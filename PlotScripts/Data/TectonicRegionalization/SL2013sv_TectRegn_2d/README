@@ -1,0 +1,78 @@
+Tectonic Regionalization of SL2013sv at 2 degrees
+
+
+SL2013sv: A global, vertically-polarized shear speed model of the upper
+            mantle and transition zone.
+
+Contact:  Andrew Schaeffer (andrew.schaeffer@uottawa.ca)
+            Department of Earth and Environmental Sciences
+            University of Ottawa, Canada
+          Sergei Lebedev   (sergei@cp.dias.ie)
+            Geophysics Section,
+            Dublin Institute for Advanced Studies
+            Dublin, Ireland
+
+Websites:
+Regionalization: http://andrewjschaeffer.wordpress.com/tomography/sl2013sv-tectonic-regionalization
+                 http://goo.gl/jJYVpY
+SL2013sv Model:  http://andrewjschaeffer.wordpress.com/tomography/sl2013sv/
+                 http://goo.gl/a2PpW1
+
+
+TYPE:
+ This archive contains files with the SL2013sv Tectonic Regionalization
+ gridded onto an evenly-spaced lat-lon grid at 2 degrees.
+
+If you have any questions regarding the methodology or the construction
+of the model, please contact the authors. If you use the regionalization,
+we would request that you cite the first reference indicated below. The
+citation for the model itself, is given in the second citation. 
+
+(1) Regionalization Citation:
+Schaeffer, A.J. and S. Lebedev, 2015. Global Heterogeneity of the lithosphere
+   and underlying mantle: A seismological appraisal based on multimode
+   surface-wave dispersion analysis, shear-velocity tomography, and
+   tectonic regionalization. in A. Khan and F. Deschamps (eds), The Earth's
+   Heterogeneous Mantle, Springer Geophysics, pg 3-46. 
+   doi: 10.1007/978-3-319-15627-9_1
+
+(2) Model Citation:
+Schaeffer, A. and S. Lebedev, 2013. Global shear speed structure of the
+   upper mantle and transition zone, Geophysical Journal International,
+   194 (1), pg 417-449.
+   doi:10.1093/gji/ggt095
+
+
+
+------------------------------------------------------------
+This archive contains the following files:
+  SL2013sv_Cluster_2d
+  SL2013sv_Cluster_Key
+  SL2013sv_Cluster.cpt
+  README (this file)
+
+SL2013sv_Cluster_2d:
+ The regionalization of SL2013sv into 6 clusters, gridded at a resolution of
+ 2 degrees laterally. The columns are:
+ # Lon Lat Type
+
+SL2013sv_Cluster_Key:
+ The key file defining the numeric value associated with each of the six
+ types of regions (see Schaeffer & Lebedev, 2015).
+
+SL2013sv_Cluster.cpt
+ Colour pallete file used in assigning regions as in Schaeffer & Lebedev (2015).
+
+
+-----------------------------------------------------------
+To plot these files using GMT, grid them as follows:
+xyz2grd -Rd -I2   -fg SL2013sv_Cluster_2d   -GSL2013sv_Cluster_2d.grd
+
+As they are categorical plots, it is best to use grdimage as opposed to
+grdview. Ie:
+grdimage -JN0/7i -Rd -Bg30/g10 -CSL2013sv_Cluster.cpt SL2013sv_Cluster_2d.grd -P > SL2013sv_Cluster_2d.ps
+
+
+------------------------------------------------------------
+16-Aug-2016, A. Schaeffer, S Lebedev
+

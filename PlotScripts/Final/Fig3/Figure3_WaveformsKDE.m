@@ -20,8 +20,9 @@ function Figure3_WaveformsKDE()
     LABEL_C3 = '\color{green}C3 (Metasomatic)';
     LABEL_C4 = '\color{black}C4 (Deep)';
     
-    LABEL_X_SCATTER = ''; % Removed CAM-22 LAB Depth (km) per user request
-    LABEL_X_WAVE = 'Depth (km)';
+    LABEL_X_SCATTER = 'Thermal LAB (km)'; % x-axis label of (f), shared by (g); was a title above (g), which read as g's title
+    LABEL_Y_SCATTER = 'Seismic depth (km)'; % same name and axis as the record sections b-e
+    LABEL_X_WAVE = 'Seismic depth (km)';   % same name as the f,g depth axis
     LABEL_Y_WAVE = 'Station Index';
     
     %% 1. Load Seismic Data
@@ -125,9 +126,9 @@ function Figure3_WaveformsKDE()
     px_top_s = 0.77;
     main_ax_top = axes('Position', [px_top_s, py_top, w_main, h_main]);
     top_ax_top  = axes('Position', [px_top_s, py_top + h_main + 0.01, w_main, h_marg]);
-    right_ax_top = axes('Position', [px_top_s + w_main + 0.005, py_top, w_marg, h_main]);
+    right_ax_top = axes('Position', [px_top_s + w_main + 0.04, py_top, w_marg, h_main]);   % moved right (was +0.005) to clear the depth labels
     
-    plotjointkde(main_ax_top, top_ax_top, right_ax_top, st_cam_lab, seismic_depth, c_indices, c_colors, [2, 3], true, true, true, CFG, LABEL_X_SCATTER);
+    plotjointkde(main_ax_top, top_ax_top, right_ax_top, st_cam_lab, seismic_depth, c_indices, c_colors, [2, 3], true, true, true, CFG, LABEL_X_SCATTER, LABEL_Y_SCATTER);
     annotation(f, 'textbox', [px_top_s, py_top+0.01, 0.05, 0.05], 'String', '(f)', 'EdgeColor', 'none', 'FontSize', CFG.font_title, 'FontWeight', 'bold');
     
     % B. Bottom Row (C1/C4 waveforms and scatter on the right)
@@ -146,22 +147,21 @@ function Figure3_WaveformsKDE()
     px_bot_s = 0.77;
     main_ax_bot = axes('Position', [px_bot_s, py_bot, w_main, h_main]);
     top_ax_bot  = axes('Position', [px_bot_s, py_bot - h_marg - 0.01, w_main, h_marg]);
-    right_ax_bot = axes('Position', [px_bot_s + w_main + 0.005, py_bot, w_marg, h_main]);
+    right_ax_bot = axes('Position', [px_bot_s + w_main + 0.04, py_bot, w_marg, h_main]);   % moved right (was +0.005)
     
-    plotjointkde(main_ax_bot, top_ax_bot, right_ax_bot, st_cam_lab, seismic_depth, c_indices, c_colors, [1, 4], false, false, false, CFG, LABEL_X_SCATTER);
+    plotjointkde(main_ax_bot, top_ax_bot, right_ax_bot, st_cam_lab, seismic_depth, c_indices, c_colors, [1, 4], false, false, false, CFG, LABEL_X_SCATTER, LABEL_Y_SCATTER);
     annotation(f, 'textbox', [px_bot_s, py_bot+0.01, 0.05, 0.05], 'String', '(g)', 'EdgeColor', 'none', 'FontSize', CFG.font_title, 'FontWeight', 'bold');
     
-    title(main_ax_bot, 'Thermal LAB (km)', 'FontSize', CFG.font_title, 'FontWeight', 'bold');
     
     % Save Figure
     exportgraphics(f, '../../Figures/Global_Study/Figure3_WaveformsKDE.png', 'Resolution', 300);
     disp('Figure saved as Figures/Global_Study/Figure3_WaveformsKDE.png');
 end
 
-function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colors, cluster_ids, show_xlabel, hist_on_top, show_xticklabels, CFG, LABEL_X_SCATTER)
+function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colors, cluster_ids, show_xlabel, hist_on_top, show_xticklabels, CFG, LABEL_X_SCATTER, LABEL_Y_SCATTER)
     % Plot 1:1 reference line on main axis
     hold(main_ax, 'on');
-    plot(main_ax, [10 300], [10 300], 'r--', 'LineWidth', 1.5);
+    plot(main_ax, [10 310], [10 310], 'r--', 'LineWidth', 1.5);   % 1:1 line (clipped by the axes)
     
     hold(top_ax, 'on');
     hold(right_ax, 'on');
@@ -205,16 +205,16 @@ function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colo
     
     % Style main axis
     xlim(main_ax, [10 300]);
-    ylim(main_ax, [10 300]);
+    ylim(main_ax, [60 310]);   % same depth axis as the record sections beside it (6-31 s shown as 60-310 km); 35 picks at 54-60 km fall above it, as they fall outside the record sections
     box(main_ax, 'on');
     grid(main_ax, 'on');
     
     if show_xlabel
-        xlabel(main_ax, LABEL_X_SCATTER, 'FontSize', CFG.font_label, 'FontWeight', 'bold');
+        xlabel(main_ax, LABEL_X_SCATTER, 'FontSize', CFG.font_title, 'FontWeight', 'bold');   % font_title (font_label 30 is wider than the panel)
     else
         xlabel(main_ax, '');
     end
-    ylabel(main_ax, ''); % Omit Y-label
+    ylabel(main_ax, ''); % Y-label drawn right of the marginal instead (see below)
     
     % Flip Y-axis so depth increases downward (matching the waveforms)
     set(main_ax, 'YDir', 'reverse');
@@ -222,8 +222,8 @@ function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colo
     % Force X-axis to the bottom explicitly
     set(main_ax, 'XAxisLocation', 'bottom');
     
-    % Hide Y-tick labels on the rightmost panels (scatter plots)
-    set(main_ax, 'YTickLabel', []);
+    % depth tick labels on the right-hand axis (were hidden, so 3f read against panel c's 60-310 km axis)
+    set(main_ax, 'YAxisLocation', 'right', 'YTick', [60, 100:50:300], 'YTickLabel', [60, 100:50:300]);   % same depth ticks as the waveforms
     
     if ~show_xticklabels
         set(main_ax, 'XTickLabel', []);
@@ -244,12 +244,15 @@ function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colo
     axis(top_ax, 'off');
     
     % Style right marginal axis
-    ylim(right_ax, [10 300]);
+    ylim(right_ax, [60 310]);   % match the scatter's depth axis
     if max_density_y > 0
         xlim(right_ax, [0 max_density_y * 1.1]);
     end
     set(right_ax, 'YDir', 'reverse');
     axis(right_ax, 'off');
+    % vertical-axis label to the right of the marginal (the axis itself is labelled on its right side)
+    text(right_ax, diff(xlim(right_ax)) * 1.25, mean(ylim(right_ax)), LABEL_Y_SCATTER, 'Rotation', 90, 'FontSize', CFG.font_title, ...
+        'FontWeight', 'bold', 'HorizontalAlignment', 'center', 'VerticalAlignment', 'top');
 end
 
 function plotwaveforms(ax_handle, RF_file_path, color_theme, title_str, show_depth_labels, show_yticklabels, show_ylabel, CFG, LABEL_X_WAVE, LABEL_Y_WAVE)

@@ -1,0 +1,3 @@
+[submodule "PlotScripts/Data/global_tectonics"]
+	path = PlotScripts/Data/global_tectonics
+	url = https://github.com/dhasterok/global_tectonics.git

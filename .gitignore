@@ -1,8 +1,36 @@
 .DS_Store
 *
 !.gitignore
+!.gitmodules
 !PlotScripts/
 !PlotScripts/**
 PlotScripts/Data/GlobalVs_Models/votemap_100_km.mat
 !README.md
 PlotScripts/Data/GeologicalData/Africa/geoData/etopo1_ice_c_f4/
+__pycache__/
+*.pyc
+*.asv
+PlotScripts/Data/EarthByte_Craton_Boundaries/
+# Exploratory and superseded code stays local (kept in git history before 2027-01-01)
+PlotScripts/Draft/
+PlotScripts/Archive/
+# Main-text outputs: only those the Final/ scripts write
+PlotScripts/Figures/Global_Study/*
+!PlotScripts/Figures/Global_Study/Figure1_CRISP_Denoising.png
+!PlotScripts/Figures/Global_Study/Figure2_FeatureStatsFinal.png
+!PlotScripts/Figures/Global_Study/Figure3_Composite.png
+!PlotScripts/Figures/Global_Study/Figure3_Map.png
+!PlotScripts/Figures/Global_Study/Figure3_Map_USInset.png
+!PlotScripts/Figures/Global_Study/Figure3_WaveformsKDE.png
+!PlotScripts/Figures/Global_Study/Figure4_TectonicValidation.png
+# Other local output folders
+PlotScripts/Figures/ForPub/
+PlotScripts/Figures/Ideas4Chap4/
+PlotScripts/Figures/*.py
+# Data no figure script reads (kept locally)
+PlotScripts/Data/GeologicalData/*
+!PlotScripts/Data/GeologicalData/BedleCratons/
+!PlotScripts/Data/GeologicalData/PearsonCratons/
+PlotScripts/Data/MeltContent/
+PlotScripts/Data/WINTERC_G/
+PlotScripts/Data/GlobalVs_Models/

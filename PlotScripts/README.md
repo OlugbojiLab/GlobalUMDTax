@@ -1,104 +1,138 @@
-# GlobalUMDTax: Plotting Scripts & Data
+# GlobalUMDTax: figure scripts and data
 
-This directory (`PlotScripts`) contains the MATLAB scripts and data necessary to reproduce the figures for the GlobalUMDTax manuscript.
+This directory (`PlotScripts`) contains the scripts and data that reproduce the figures of
+*The Mosaic Architecture of Continental Lithosphere*.
 
-## Project Structure
+## Start here: which script makes which figure
 
-```text
-PlotScripts/
-├── Data/                 # All data files and dependencies needed to run the scripts
-│   ├── m_map/            # Mapping library (dependency)
-│   ├── slanCM/           # Custom colormap library (dependency)
-│   ├── Velocity_Models/  # Tomography models (CAM22, etc.)
-│   ├── MachineLearningData/  # Clustering results and metadata
-│   └── ...               # (Other shapefiles and models)
-├── Draft/                # Exploratory and working scripts (not guaranteed current)
-├── Final/                # Canonical scripts, one location per main-text figure -- see Final/README.md
-├── Archive/              # Confirmed-superseded scripts, kept for history (see Final/README.md)
-└── README.md             # This guide
+**[`figure_index.csv`](figure_index.csv)** has one row per figure of the manuscript (main text 1–5,
+Supplementary 1–29, in the revised manuscript's order). Each row gives:
+
+| Column | Meaning |
+|---|---|
+| `figure` | `Fig N` (main text) or `SI N` (Supplementary Information) |
+| `manuscript_file` | the file name of the figure the manuscript includes |
+| `script` | the script that makes it, relative to `PlotScripts/` |
+| `output` | where the script writes it, relative to `PlotScripts/` |
+| `status` | see below |
+| `notes` | anything needed to run it or to read the comparison |
+
+| `status` | Meaning |
+|---|---|
+| `identical` | the script reproduces the manuscript file pixel for pixel |
+| `rebuilt_verified` | the original plotting code was not kept. The script was rebuilt and checked against the manuscript figure: same data and values, restyled drawing. |
+| `in_repo_unverified` | the original processing script is here for the record but has not been re-run and checked |
+| `not_rebuilt` | not yet reproducible from this repository |
+| `revision_analysis` | made by a revision-round analysis not yet in this repository |
+| `artwork` | an illustration, not made by code |
+
+Supplementary file names keep the numbers of the submitted SI (e.g. Supplementary Fig. 28 is
+`FigureS18_AnisotropyCrossSections.pdf`); the index maps one to the other.
+
+## Getting the code and data
+
+```
+git clone --recursive https://github.com/OlugbojiLab/GlobalUMDTax.git
 ```
 
-## Geological Datasets
+`--recursive` also fetches `PlotScripts/Data/global_tectonics` (Hasterok et al. 2022), which is a git
+submodule. In an existing clone, run `git submodule update --init`. Every other input is in this
+repository.
 
-The `PlotCratons.m` script (located in `Draft/FigX/`) explores various geological datasets that define craton boundaries and tectonic plates globally and regionally. The current available data includes:
+## Running the scripts
 
-1. **Global Tectonics:**
-   - **Cratons:** `Data/global_tectonics/plates&provinces/shp/cratons.shp` (Currently active in plot)
-   - **Plate Boundaries:** `Data/global_tectonics/plates&provinces/shp/plate_boundaries.shp` (Currently active in plot)
-   - *Reference: Hasterok, D., et al. (2022). New maps of global geologic provinces and tectonic plates. Earth-Science Reviews, 231, 104069. [DOI: 10.1016/j.earscirev.2022.104069](https://doi.org/10.1016/j.earscirev.2022.104069)*
-2. **EarthByte Craton Boundaries:** `Data/EarthByte_Craton_Boundaries/Craton_Data/Craton_Boundaries.shp` (Commented out)
-   - *Reference: Craton boundary detection from full-waveform tomography model reveals links to critical metal deposits. [DOI: 10.1016/j.gsf.2025.102176](https://doi.org/10.1016/j.gsf.2025.102176)*
-3. **North America Physiographic Regions:** `Data/GeologicalData/north america/physio_shp/physio.shp` (Commented out)
-4. **Oceania Geological Regions:** `Data/GeologicalData/oceania/Geological_Regions_of_Australia.shp` (Commented out)
-5. **Africa Archean Blocks (CSV):** `Data/GeologicalData/Africa/Archean_Blocks/*.csv` (Multiple Archean blocks, commented out)
-6. **Africa Lekic Cratons (MAT):** `Data/GeologicalData/Africa/geoData/AfricaCratons_Lekic.mat` (Commented out)
-   - *Reference: French, S. W., & Romanowicz, B. A. (or Lekic, V.) - Outlines based on global/regional tomography models.*
+**MATLAB** (R2022b) with the Mapping Toolbox (`shaperead`, `distance`, `track2`, `reckon`, `azimuth`) and the
+Statistics and Machine Learning Toolbox (`ksdensity`). Each script
+uses relative paths written for a script two levels below `PlotScripts/` (`../../Data/...`), so run
+it with its own folder as MATLAB's current folder:
 
-7. **Bedle Craton Boundaries (KML):** `Data/GeologicalData/BedleCratons/*.kml`
-   - *Reference: Bedle, H. (2021). [DOI: 10.1029/2021TC006714](https://doi.org/10.1029/2021TC006714)*
+```
+cd PlotScripts/Final/Fig3
+matlab -nodisplay -nosplash -batch "Figure3_Map"
+```
 
-## Important Note on Large Data Files
+This runs without opening any window. The figure content is exactly that of the manuscript, but the
+image can come out at a different pixel size: MATLAB lays out a figure differently with and without a
+display, and the submitted files were exported from a session with one. Run the same command without
+`-nodisplay`, or from the MATLAB desktop, to match their pixel size.
 
-> [!WARNING]
-> Due to GitHub's file size limits, the `votemap_100_km.mat` file (~397MB) is **not included in this repository**.
-> **To run `Figure2b` and `Figure2c`, you must download this file separately.**
-> 
-> **Download location:**
-> It is hosted on our internal NAS (`repovibranium`) and can be downloaded via this shareable link:
-> **[Download Large Files (including votemap_100_km.mat)](https://repovibranium.quickconnect.to/sharing/phF28aHED)**
-> 
-> **Installation:**
-> Place the downloaded `votemap_100_km.mat` file into the following directory relative to the scripts:
-> `Data/GlobalVs_Models/votemap_100_km.mat`
+**Python** (the clustering figures, SI 19–24): Python 3 with numpy, scipy, pandas, matplotlib and
+scikit-learn. See `Final/SI_Clustering/README.md`.
 
-## Running the Scripts
-
-All scripts are written in **MATLAB (R2022b or newer recommended)** and rely on the local `Data/`
-folder. They use relative paths written for a script sitting **two levels below `PlotScripts/`**
-(e.g. `../../Data/...`), so run each one with its own containing folder as MATLAB's current
-directory — not the `PlotScripts/` root.
-
-### Final Figures — one canonical script (or small set) per figure, in `Final/FigN/`
-
-As of the 2026-09-24 cleanup, every main-text figure has exactly one canonical location — see
-**`Final/README.md`** for the authoritative, detailed list (dependencies, output filenames, and
-for Figure 3 specifically, the composite pipeline order — it's built from two pieces plus a
-compositing step, which isn't obvious from the file names alone). Summary:
+Main-text figures (details, and the order for Figure 3's three scripts, in
+[`Final/README.md`](Final/README.md)):
 
 - **Figure 1:** `Final/Fig1/Figure1_CRISP_Denoising.m`
 - **Figure 2:** `Final/Fig2/Figure2_FeatureStatsFinal.m`
-- **Figure 3:** `Final/Fig3/Figure3_Map.m` + `Figure3_WaveformsKDE.m` + `Figure3_Composite.m` (run in that order)
-- **Figure 4:** `Final/Fig4/Figure4_TectonicValidation.m`
-- **Figure 5:** No script — illustrator-produced, see `Revisions/tracked_revision/Figures/Revision3_Final_Figure5.png`
+- **Figure 3:** `Final/Fig3/Figure3_Map.m`, then `Figure3_WaveformsKDE.m`, then `Figure3_Composite.m`
+- **Figure 4:** `Final/Fig4/Figure4_TectonicValidation.m` draws the submitted version of Figure 4
+- **Figure 5:** an illustration; no script
 
-**To run a script:**
-1. Open MATLAB.
-2. Navigate your Current Folder to the script's own directory (e.g., `cd PlotScripts/Final/Fig3`).
-3. Run it by name (e.g., type `Figure3_Map` in the command window).
-4. The generated figure is saved to `Figures/Global_Study/`.
+## Comparing with the manuscript
 
-### `Draft/` and `Archive/`
+[`Tools/compare_with_submitted.py`](Tools/compare_with_submitted.py) checks every built figure
+against a folder of the manuscript's figure files:
 
-`Draft/` holds exploratory/working scripts for figures beyond the main four above (SI figures,
-in-progress work) — nothing in here is guaranteed current. `Archive/` holds scripts and files
-confirmed superseded during the 2026-09-24 cleanup (moved via `git mv`, not deleted, so history
-is intact) — filenames there are suffixed with why each was retired (`_STALE`, `_BROKEN`,
-`_WrongContent`, `_no_cratons`, etc.).
+```
+cd PlotScripts
+python Tools/compare_with_submitted.py --submitted /path/to/manuscript/figures --out /tmp/figure_comparison
+```
 
-## Figure-numbering trap
+- It finds each `manuscript_file` by name anywhere under `--submitted`. Give `--submitted` more
+  than once to search several folders; the first match wins. Put full-resolution copies first,
+  since downsampled copies never match byte for byte.
+- For each figure it reports `byte-identical`, `pixel-identical`, or the pixel difference after
+  rendering both to the same width.
+- With `--out` it also writes a manuscript | repository | difference image per figure.
+- It prints a Markdown table with one line per figure, including those not built here.
 
-The manuscript was restructured mid-review (current Figure 3 was the old Figure 1; current
-Figure 4 was the old Figure 3). Some filenames still in `Draft/` reflect the *old* numbering —
-if you're ever tempted to treat a `Draft/` script named `Figure1*` as feeding current Figure 1,
-check `Final/README.md`'s figure-numbering note first.
+Rebuilt figures (`rebuilt_verified`) are redrawn, so they are expected to differ in pixels. Their
+folder README says what was checked (station counts, class shares, statistics).
+
+It needs Python 3 with numpy, matplotlib and Pillow, and `pdftoppm` (poppler) for PDF figures.
+
+## Layout
+
+```text
+PlotScripts/
+├── figure_index.csv      # one row per manuscript figure: script, output, status
+├── Tools/                # compare_with_submitted.py
+├── Final/                # the figure scripts -- see Final/README.md
+│   ├── Fig1/ … Fig4/     #   main-text figures
+│   └── SI_*/             #   Supplementary figures, grouped by topic, each with a README
+├── Data/                 # inputs, and the MATLAB libraries the scripts use (sources below)
+└── Figures/              # outputs: Global_Study/ for the main text, SI_*/ for the SI
+```
+
+## Data sources
+
+All data here come from published, openly available studies. Please cite them if you reuse them.
+
+| Data | Folder | Source |
+|---|---|---|
+| Receiver-function discontinuities, their thermal features (CAM2022 and WINTERC-G temperatures) and the clustering results | `Data/MachineLearningData/rf_global_clustering/` | this study; temperatures from the two models below |
+| CAM2022 velocity and temperature model | `Data/Velocity_Models/` | Priestley, K., Ho, T., Takei, Y. & McKenzie, D. (2024), *Earth Planet. Sci. Lett.* 626, 118525, [doi:10.1016/j.epsl.2023.118525](https://doi.org/10.1016/j.epsl.2023.118525); via the IRIS EMC, [doi:10.17611/dp/emc.2024.cam2022.1](https://doi.org/10.17611/dp/emc.2024.cam2022.1) |
+| WINTERC-G thermochemical model (temperatures in the clustering table) | — | Fullea, J., Lebedev, S., Martinec, Z. & Celli, N. L. (2021), *Geophys. J. Int.* 226, 146–191 |
+| 3DLGL-TPESv azimuthal anisotropy | `Data/Anisotropy/` | Debayle, E., Dubuffet, F. & Durand, S. (2016), *Geophys. Res. Lett.* 43, 674–682, [doi:10.1002/2015GL067329](https://doi.org/10.1002/2015GL067329); via the IRIS EMC, [doi:10.17611/dp/emc.2015.3dlgltpesv.1](https://doi.org/10.17611/dp/emc.2015.3dlgltpesv.1) |
+| Mantle solidi | `Data/MantleSolidi/` | Katz, R. F., Spiegelman, M. & Langmuir, C. H. (2003), *Geochem. Geophys. Geosyst.* 4(9), [doi:10.1029/2002GC000433](https://doi.org/10.1029/2002GC000433); Green, D. H. (2015), *Phys. Chem. Miner.* 42, 95–122 (digitised) |
+| SL2013sv tectonic regionalization | `Data/TectonicRegionalization/` | Schaeffer, A. J. & Lebedev, S. (2015), in *The Earth's Heterogeneous Mantle*, Springer, 3–46, [doi:10.1007/978-3-319-15627-9_1](https://doi.org/10.1007/978-3-319-15627-9_1) (see the README in that folder) |
+| Plate boundaries (submodule) | `Data/global_tectonics/` | Hasterok, D. et al. (2022), *Earth-Sci. Rev.* 231, 104069, [doi:10.1016/j.earscirev.2022.104069](https://doi.org/10.1016/j.earscirev.2022.104069) |
+| Craton outlines | `Data/GeologicalData/BedleCratons/`, `Data/GeologicalData/PearsonCratons/` | Bedle, H., Cooper, C. M. & Frost, C. D. (2021), *Tectonics*, [doi:10.1029/2021TC006714](https://doi.org/10.1029/2021TC006714); Pearson, D. G. et al. (2021), *Nature* 596, 199–210 (digitised) |
+| Reconstructed subduction zones | `Data/VedSlabContours/` | Young, A. et al. (2019), *Geosci. Front.* 10, 989–1013, [doi:10.1016/j.gsf.2018.05.011](https://doi.org/10.1016/j.gsf.2018.05.011) |
+| Paleo-coastlines at 90, 150 and 200 Ma | `Data/PaleoCoastlines/` | Seton, M. et al. (2012), *Earth-Sci. Rev.* 113, 212–270, [doi:10.1016/j.earscirev.2012.03.002](https://doi.org/10.1016/j.earscirev.2012.03.002); served by the GPlates Web Service (saved 2027-01-01) |
+| Ocean mask | `Data/maskocean.mat`, `Data/landmask/` | landmask (C. Greene), MATLAB library |
+| Coastlines | `Data/ContinentCoastlines/` | Natural Earth (public domain) |
+| Mapping and colour maps | `Data/m_map/`, `Data/slanCM/` | M_Map (R. Pawlowicz); slanCM (Z. Liu), MATLAB libraries |
+
+## Figure numbering
+
+The manuscript was restructured during review: the current Figure 3 was the original Figure 1, and
+the current Figure 4 the original Figure 3. Script names in `Final/` follow the current numbering.
+Supplementary file names keep the numbers of the submitted SI. When in doubt, go by
+`figure_index.csv`, not by file names.
 
 ## Contributing
 
-When modifying or adding new scripts:
-- **Always use relative paths** pointing to the `Data/` directory (`../../Data/...`).
-- **Never commit massive files** (>50MB). Add them to `.gitignore` and host them externally.
-- **Dependencies:** If your script requires a new toolbox or library, place it in `Data/` and update this README.
-- **If you promote a `Draft/` script to canonical status**, move it into `Final/FigN/` (not just
-  copy it — use `git mv` so history follows), archive whatever it superseded, and update
-  `Final/README.md`. The 2026-09-24 cleanup exists specifically because this wasn't done
-  consistently before, and it cost real time to untangle.
+- Use relative paths into `Data/` (`../../Data/...`), as the existing scripts do.
+- Do not commit files over 50 MB, personal paths, or exploratory scripts.
+- Add or update the figure's row in `figure_index.csv`, and re-run `Tools/compare_with_submitted.py`.
