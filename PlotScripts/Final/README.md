@@ -55,7 +55,7 @@ the tectonic composition of that class against the composition of the whole netw
 | [`SI_Thermal/`](SI_Thermal/README.md) | 6, 26 | Discontinuity temperatures against mantle solidi, and melt likelihood from the solidus ratio |
 | [`SI_Subduction/`](SI_Subduction/README.md) | 9 | C4 stations against reconstructed Mesozoic subduction zones |
 | [`SI_Discontinuities/`](SI_Discontinuities/README.md) | 10, 17, 18 | Depth of each class relative to the thermal LAB; comparison with the topside S reflectors of Liu & Shearer (2021); stations with two MLDs |
-| [`SI_SparseRadon/`](SI_SparseRadon/README.md) | 16 | The Radon mask against the conversions of realistic Earth models (CRUST1.0 crust over the CAM-22 mantle) |
+| [`SI_SparseRadon/`](SI_SparseRadon/README.md) | 12–16 | The sparse Radon transform step by step on a synthetic and on real data, three stations with an arrival near 70 km, and the Radon mask against the conversions of realistic Earth models (CRUST1.0 crust over the CAM-22 mantle) |
 | [`SI_Clustering/`](SI_Clustering/README.md) | 19–25 | Clustering robustness: validation indices, GMM against k-means and agglomerative clustering, t-SNE against other embeddings, number of clusters (Python), and the two groups of C4 at five clusters (MATLAB) |
 | [`SI_Anisotropy/`](SI_Anisotropy/README.md) | 28 | Discontinuity depths against the depth gradient of the azimuthal-anisotropy fast axis, along ten continental transects |
 | `Fig1/Provenance/` | 1, 5, 11 | The original CRISP-RF processing scripts, kept for the record; not verified runnable |

@@ -15,10 +15,10 @@ SI 8,FigureS14_CompositionalModelWINTERC.pdf,,,not_rebuilt,Carbonate-proximity i
 SI 9,FigureS20_C4SubductionCorrelation.png,Final/SI_Subduction/C4SubductionCorrelation.m,Figures/SI_Subduction/SupFig09_C4SubductionCorrelation.png,identical,Pixel-identical to the full-resolution figure file when run with a display (the committed output); headless runs give the same content at a different pixel size
 SI 10,FigureR1_DepthMinusLAB.png,Final/SI_Discontinuities/DepthMinusLAB.m,Figures/SI_Discontinuities/SupFig10_DepthMinusLAB.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 11,FigureS2_ResidualNoiseValidation.png,Final/Fig1/Provenance/Code_S2_Residuals_matrix.m,,in_repo_unverified,Original processing script kept for the record; not verified runnable
-SI 12,FigureR1_SparseSolverSynthetic.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 13,FigureR1_SparseSolverKMBL.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 14,FigureR1_RealData70to80km.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 15,FigureR1_Synthetic70kmThinCrust.png,,,revision_analysis,Revision analysis not yet in this repo
+SI 12,FigureR1_SparseSolverSynthetic.png,Final/SI_SparseRadon/SparseSolverSynthetic.m,Figures/SI_SparseRadon/SupFig12_SparseSolverSynthetic.png,identical,Pixel-identical to the full-resolution figure file at 2060x1173 (the SI embeds a reduced copy)
+SI 13,FigureR1_SparseSolverKMBL.png,Final/SI_SparseRadon/SparseSolverKMBL.m,Figures/SI_SparseRadon/SupFig13_SparseSolverKMBL.png,identical,Pixel-identical to the full-resolution figure file at 2062x1752 (the SI embeds a reduced copy)
+SI 14,FigureR1_RealData70to80km.png,Final/SI_SparseRadon/RealData70to80km.m,Figures/SI_SparseRadon/SupFig14_RealData70to80km.png,identical,Pixel-identical to the full-resolution figure file at 2056x1855 (the SI embeds a reduced copy)
+SI 15,FigureR1_Synthetic70kmThinCrust.png,Final/SI_SparseRadon/Synthetic70kmThinCrust.m,Figures/SI_SparseRadon/SupFig15_Synthetic70kmThinCrust.png,identical,Pixel-identical to the full-resolution figure file at 2059x1245 (the SI embeds a reduced copy)
 SI 16,FigureR1_MaskBounds.png,Final/SI_SparseRadon/MaskBounds.m,Figures/SI_SparseRadon/SupFig16_MaskBounds.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 17,FigureR1_LiuShearerComparison.png,Final/SI_Discontinuities/LiuShearerComparison.m,Figures/SI_Discontinuities/SupFig17_LiuShearerComparison.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 18,FigureR1_TwoMLDs.png,Final/SI_Discontinuities/TwoMLDs.m,Figures/SI_Discontinuities/SupFig18_TwoMLDs.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
