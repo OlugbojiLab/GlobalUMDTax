@@ -51,12 +51,13 @@ the tectonic composition of that class against the composition of the whole netw
 
 | Folder | Supplementary Figs. | What |
 |---|---|---|
-| [`SI_Thermal/`](SI_Thermal/README.md) | 6, 26 | Discontinuity temperatures against mantle solidi, and melt likelihood from the solidus ratio |
+| [`SI_Thermal/`](SI_Thermal/README.md) | 2, 6, 26 | Temperature at 100 km in the two thermal models, discontinuity temperatures against mantle solidi, and melt likelihood from the solidus ratio |
+| [`SI_Classes/`](SI_Classes/README.md) | 3, 4, 7, 8 | Class statistics in the two thermal models, and the compositional models for C3 |
 | [`SI_Subduction/`](SI_Subduction/README.md) | 9 | C4 stations against reconstructed Mesozoic subduction zones |
 | [`SI_Discontinuities/`](SI_Discontinuities/README.md) | 10, 17, 18 | Depth of each class relative to the thermal LAB; comparison with the topside S reflectors of Liu & Shearer (2021); stations with two MLDs |
 | [`SI_SparseRadon/`](SI_SparseRadon/README.md) | 12–16 | The sparse Radon transform step by step on a synthetic and on real data, three stations with an arrival near 70 km, and the Radon mask against the conversions of realistic Earth models (CRUST1.0 crust over the CAM-22 mantle) |
 | [`SI_Clustering/`](SI_Clustering/README.md) | 19–25 | Clustering robustness: validation indices, GMM against k-means and agglomerative clustering, t-SNE against other embeddings, number of clusters (Python), and the two groups of C4 at five clusters (MATLAB) |
-| [`SI_Anisotropy/`](SI_Anisotropy/README.md) | 28 | Discontinuity depths against the depth gradient of the azimuthal-anisotropy fast axis, along ten continental transects |
+| [`SI_Anisotropy/`](SI_Anisotropy/README.md) | 27, 28, 29 | Discontinuity depths against the depth gradient of the azimuthal-anisotropy fast axis: the overlap statistics, the ten continental transects, and the same test for North America with a second anisotropy model |
 | [`SI_Imaging/`](SI_Imaging/README.md) | 1, 5, 11 | The Sp-RF benchmark against Ps-RFs, the denoising and taxonomy figure, and the residual-noise validation |
 
 Each `SI_*` folder has a README giving its inputs, the original script it was adapted from, and how its
