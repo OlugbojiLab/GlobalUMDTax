@@ -22,9 +22,8 @@ Headless runs give the manuscript's content; pixel sizes can differ from the man
 
 **Figure 1, CRISP-RF denoising validation (`Fig1/`).** `Figure1_CRISP_Denoising.m` draws all four
 panels: raw Ps receiver functions, denoised Ps, the Sp benchmark, and denoised Ps on the subset
-matched to the Sp stations. It reads the four `.mat` files in its folder and uses `jbfill.m`.
-Output: `Fig1/Fig1_CRISPRFDenoising.png`. `Fig1/Provenance/` keeps the processing scripts that produced
-those `.mat` files, for the record (see its README).
+matched to the Sp stations. It reads the four receiver-function matrices in
+`../Data/CRISPRF_Imaging/` and uses `jbfill.m`. Output: `Fig1/Fig1_CRISPRFDenoising.png`.
 
 **Figure 2, the physical feature space (`Fig2/`).** `Figure2_PhysicalFeatureSpace.m` draws the joint
 densities of depth against attenuation, temperature and shear-wave speed perturbation, the t-SNE
@@ -58,7 +57,7 @@ the tectonic composition of that class against the composition of the whole netw
 | [`SI_SparseRadon/`](SI_SparseRadon/README.md) | 12–16 | The sparse Radon transform step by step on a synthetic and on real data, three stations with an arrival near 70 km, and the Radon mask against the conversions of realistic Earth models (CRUST1.0 crust over the CAM-22 mantle) |
 | [`SI_Clustering/`](SI_Clustering/README.md) | 19–25 | Clustering robustness: validation indices, GMM against k-means and agglomerative clustering, t-SNE against other embeddings, number of clusters (Python), and the two groups of C4 at five clusters (MATLAB) |
 | [`SI_Anisotropy/`](SI_Anisotropy/README.md) | 28 | Discontinuity depths against the depth gradient of the azimuthal-anisotropy fast axis, along ten continental transects |
-| `Fig1/Provenance/` | 1, 5, 11 | The original CRISP-RF processing scripts, kept for the record; not verified runnable |
+| [`SI_Imaging/`](SI_Imaging/README.md) | 1, 5, 11 | The Sp-RF benchmark against Ps-RFs, the denoising and taxonomy figure, and the residual-noise validation |
 
 Each `SI_*` folder has a README giving its inputs, the original script it was adapted from, and how its
 output was checked against the manuscript figure. Supplementary figures not in the table above are not

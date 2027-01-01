@@ -21,9 +21,8 @@ Supplementary 1–29, in the revised manuscript's order). Each row gives:
 |---|---|
 | `identical` | the script reproduces the figure file pixel for pixel (at full resolution: the Supplementary Information PDF embeds reduced copies of some figures) |
 | `rebuilt_verified` | the original plotting code was not kept. The script was rebuilt and checked against the manuscript figure: same data and values, restyled drawing. |
-| `in_repo_unverified` | the original processing script is here for the record but has not been re-run and checked |
+| `rebuilt_differs` | rebuilt as for `rebuilt_verified`, but one or more panels differ from the manuscript figure in content, because the data behind them is not in this repository. The `notes` column names the difference. |
 | `not_rebuilt` | not yet reproducible from this repository |
-| `revision_analysis` | made by a revision-round analysis not yet in this repository |
 | `artwork` | an illustration, not made by code |
 
 Outputs are named by their number in the manuscript (`Fig<N>_`, `SupFig<NN>_`); the `manuscript_file`
@@ -111,6 +110,7 @@ All data here come from published, openly available studies. Please cite them if
 | Data | Folder | Source |
 |---|---|---|
 | Receiver-function discontinuities, their thermal features (CAM2022 and WINTERC-G temperatures) and the clustering results | `Data/MachineLearningData/rf_global_clustering/` | this study; temperatures from the two models below |
+| Receiver-function matrices behind Figures 1 and Supplementary Figs. 1, 5 and 11 (raw, denoised and sequenced Ps-RFs, the 122-station Sp-RF subset, and the residual traces) | `Data/CRISPRF_Imaging/` | this study, except the Sp receiver functions of Hua et al. (2023); see the README in that folder |
 | CAM2022 velocity and temperature model | `Data/Velocity_Models/` | Priestley, K., Ho, T., Takei, Y. & McKenzie, D. (2024), *Earth Planet. Sci. Lett.* 626, 118525, [doi:10.1016/j.epsl.2023.118525](https://doi.org/10.1016/j.epsl.2023.118525); via the IRIS EMC, [doi:10.17611/dp/emc.2024.cam2022.1](https://doi.org/10.17611/dp/emc.2024.cam2022.1) |
 | WINTERC-G thermochemical model (temperatures in the clustering table) | — | Fullea, J., Lebedev, S., Martinec, Z. & Celli, N. L. (2021), *Geophys. J. Int.* 226, 146–191 |
 | Per-station Radon-mask curvature curves (SI 16) | `Data/SparseRadon/` | this study, from the CRUST1.0 crustal model (Laske, G., Masters, G., Ma, Z. & Pasyanos, M. (2013), *Geophys. Res. Abstr.* 15, EGU2013-2658) and the CAM2022 model above; see the README in that folder |
