@@ -91,9 +91,10 @@ What changed in all three: paths point into this repository; the figures are com
 fields the original scripts computed but never plotted are left out; and the ocean mask of the SI 27 source is
 left out too, since the oceanic regionalization types are drawn white anyway.
 
-`hatchfill2.m` is third-party code from the MATLAB File Exchange (Takeshi Ikuma, copyright 2015-2018), kept
-with its header. Nothing else in this folder is third-party except `m_map` and `slanCM`, which live under
-`Data/` with their own notices.
+`hatchfill2.m` is third-party code, as downloaded from [hatchfill2](https://www.mathworks.com/matlabcentral/fileexchange/53593-hatchfill2)
+on the MATLAB File Exchange (Takeshi Ikuma, based on Neil Tandon's hatchfill), unchanged. It is distributed under
+the BSD licence in `hatchfill2_license.txt`, copied from the File Exchange archive. The scripts also use two third-party libraries under `Data/`: M_Map (R. Pawlowicz) and slanCM (Z. Liu,
+with its licence in `Data/slanCM/license.txt`).
 
 ## Checks against the submitted figures
 

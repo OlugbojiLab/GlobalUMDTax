@@ -22,7 +22,6 @@ Supplementary 1–29, in the revised manuscript's order). Each row gives:
 | `identical` | the script reproduces the figure file pixel for pixel (at full resolution: the Supplementary Information PDF embeds reduced copies of some figures) |
 | `rebuilt_verified` | the original plotting code was not kept. The script was rebuilt and checked against the manuscript figure: same data and values, restyled drawing. |
 | `rebuilt_differs` | rebuilt as for `rebuilt_verified`, but one or more panels differ from the manuscript figure in content, because the data behind them is not in this repository. The `notes` column names the difference. |
-| `not_rebuilt` | not yet reproducible from this repository |
 | `artwork` | an illustration, not made by code |
 
 Outputs are named by their number in the manuscript (`Fig<N>_`, `SupFig<NN>_`); the `manuscript_file`

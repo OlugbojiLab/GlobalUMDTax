@@ -61,8 +61,7 @@ the tectonic composition of that class against the composition of the whole netw
 | [`SI_Imaging/`](SI_Imaging/README.md) | 1, 5, 11 | The Sp-RF benchmark against Ps-RFs, the denoising and taxonomy figure, and the residual-noise validation |
 
 Each `SI_*` folder has a README giving its inputs, the original script it was adapted from, and how its
-output was checked against the manuscript figure. Supplementary figures not in the table above are not
-built by any script in this repository; `../figure_index.csv` gives their status.
+output was checked against the manuscript figure. `../figure_index.csv` gives the status of every figure.
 
 ## Figure numbering
 
