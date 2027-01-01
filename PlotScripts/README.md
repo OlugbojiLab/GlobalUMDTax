@@ -19,7 +19,7 @@ Supplementary 1–29, in the revised manuscript's order). Each row gives:
 
 | `status` | Meaning |
 |---|---|
-| `identical` | the script reproduces the manuscript file pixel for pixel |
+| `identical` | the script reproduces the figure file pixel for pixel (at full resolution: the Supplementary Information PDF embeds reduced copies of some figures) |
 | `rebuilt_verified` | the original plotting code was not kept. The script was rebuilt and checked against the manuscript figure: same data and values, restyled drawing. |
 | `in_repo_unverified` | the original processing script is here for the record but has not been re-run and checked |
 | `not_rebuilt` | not yet reproducible from this repository |
@@ -113,6 +113,8 @@ All data here come from published, openly available studies. Please cite them if
 | Receiver-function discontinuities, their thermal features (CAM2022 and WINTERC-G temperatures) and the clustering results | `Data/MachineLearningData/rf_global_clustering/` | this study; temperatures from the two models below |
 | CAM2022 velocity and temperature model | `Data/Velocity_Models/` | Priestley, K., Ho, T., Takei, Y. & McKenzie, D. (2024), *Earth Planet. Sci. Lett.* 626, 118525, [doi:10.1016/j.epsl.2023.118525](https://doi.org/10.1016/j.epsl.2023.118525); via the IRIS EMC, [doi:10.17611/dp/emc.2024.cam2022.1](https://doi.org/10.17611/dp/emc.2024.cam2022.1) |
 | WINTERC-G thermochemical model (temperatures in the clustering table) | — | Fullea, J., Lebedev, S., Martinec, Z. & Celli, N. L. (2021), *Geophys. J. Int.* 226, 146–191 |
+| Per-station Radon-mask curvature curves (SI 16) | `Data/SparseRadon/` | this study, from the CRUST1.0 crustal model (Laske, G., Masters, G., Ma, Z. & Pasyanos, M. (2013), *Geophys. Res. Abstr.* 15, EGU2013-2658) and the CAM2022 model above; see the README in that folder |
+| Topside S reflector depths of Liu & Shearer (2021) and their two region outlines (SI 17) | `Data/LiuShearer/` | Liu & Shearer (2021), *J. Geophys. Res. Solid Earth* 126, e2020JB021624; no licence is stated with the picks |
 | 3DLGL-TPESv azimuthal anisotropy | `Data/Anisotropy/` | Debayle, E., Dubuffet, F. & Durand, S. (2016), *Geophys. Res. Lett.* 43, 674–682, [doi:10.1002/2015GL067329](https://doi.org/10.1002/2015GL067329); via the IRIS EMC, [doi:10.17611/dp/emc.2015.3dlgltpesv.1](https://doi.org/10.17611/dp/emc.2015.3dlgltpesv.1) |
 | Mantle solidi | `Data/MantleSolidi/` | Katz, R. F., Spiegelman, M. & Langmuir, C. H. (2003), *Geochem. Geophys. Geosyst.* 4(9), [doi:10.1029/2002GC000433](https://doi.org/10.1029/2002GC000433); Green, D. H. (2015), *Phys. Chem. Miner.* 42, 95–122 (digitised) |
 | SL2013sv tectonic regionalization | `Data/TectonicRegionalization/` | Schaeffer, A. J. & Lebedev, S. (2015), in *The Earth's Heterogeneous Mantle*, Springer, 3–46, [doi:10.1007/978-3-319-15627-9_1](https://doi.org/10.1007/978-3-319-15627-9_1) (see the README in that folder) |

@@ -13,22 +13,22 @@ SI 6,FigureS6_PTConditionsSolidus.pdf,Final/SI_Thermal/DiscontinuityTemperatureV
 SI 7,FigureS13_CompositionalModelCAM22.pdf,,,not_rebuilt,Carbonate-proximity input script located; t-SNE panel script not found
 SI 8,FigureS14_CompositionalModelWINTERC.pdf,,,not_rebuilt,Carbonate-proximity input script located; t-SNE panel script not found
 SI 9,FigureS20_C4SubductionCorrelation.png,Final/SI_Subduction/C4SubductionCorrelation.m,Figures/SI_Subduction/SupFig09_C4SubductionCorrelation.png,identical,Pixel-identical to the full-resolution figure file when run with a display (the committed output); headless runs give the same content at a different pixel size
-SI 10,FigureR1_DepthMinusLAB.png,,,revision_analysis,Revision analysis not yet in this repo
+SI 10,FigureR1_DepthMinusLAB.png,Final/SI_Discontinuities/DepthMinusLAB.m,Figures/SI_Discontinuities/SupFig10_DepthMinusLAB.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 11,FigureS2_ResidualNoiseValidation.png,Final/Fig1/Provenance/Code_S2_Residuals_matrix.m,,in_repo_unverified,Original processing script kept for the record; not verified runnable
 SI 12,FigureR1_SparseSolverSynthetic.png,,,revision_analysis,Revision analysis not yet in this repo
 SI 13,FigureR1_SparseSolverKMBL.png,,,revision_analysis,Revision analysis not yet in this repo
 SI 14,FigureR1_RealData70to80km.png,,,revision_analysis,Revision analysis not yet in this repo
 SI 15,FigureR1_Synthetic70kmThinCrust.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 16,FigureR1_MaskBounds.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 17,FigureR1_LiuShearerComparison.png,,,revision_analysis,Revision analysis not yet in this repo
-SI 18,FigureR1_TwoMLDs.png,,,revision_analysis,Revision analysis not yet in this repo
+SI 16,FigureR1_MaskBounds.png,Final/SI_SparseRadon/MaskBounds.m,Figures/SI_SparseRadon/SupFig16_MaskBounds.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
+SI 17,FigureR1_LiuShearerComparison.png,Final/SI_Discontinuities/LiuShearerComparison.m,Figures/SI_Discontinuities/SupFig17_LiuShearerComparison.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
+SI 18,FigureR1_TwoMLDs.png,Final/SI_Discontinuities/TwoMLDs.m,Figures/SI_Discontinuities/SupFig18_TwoMLDs.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 19,FigureS7_ClusterValidationMetrics.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig19_ClusterValidationMetrics.pdf,rebuilt_verified,Values match the submitted figure; styling redrawn
 SI 20,FigureS8_GMMvsKMeansComparison.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig20_GMMvsKMeansComparison.pdf,rebuilt_verified,Values match the submitted figure; styling redrawn
 SI 21,FigureS9_GMMvsAgglomerativeComparison.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig21_GMMvsAgglomerativeComparison.pdf,rebuilt_verified,Values match the submitted figure; styling redrawn
 SI 22,FigureS10_TSNEComparisonWINTERC.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig22_TSNEComparisonWINTERC.pdf,rebuilt_verified,Values match the submitted figure; styling redrawn
 SI 23,FigureS11_TSNEComparisonCAM22.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig23_TSNEComparisonCAM22.pdf,rebuilt_verified,Values match the submitted figure; styling redrawn
 SI 24,FigureS12_ClusterNumberSensitivity.pdf,Final/SI_Clustering/clustering_robustness_figures.py,Figures/SI_Clustering/SupFig24_ClusterNumberSensitivity.pdf,rebuilt_verified,Every count and ARI matches the submitted figure
-SI 25,FigureR1_C4TwoDepthGroups.png,,,revision_analysis,Revision analysis not yet in this repo
+SI 25,FigureR1_C4TwoDepthGroups.png,Final/SI_Clustering/C4TwoDepthGroups.m,Figures/SI_Clustering/SupFig25_C4TwoDepthGroups.png,identical,Pixel-identical to the full-resolution figure file (the SI embeds a reduced copy)
 SI 26,FigureS5_MeltLikelihoodAnalysis.pdf,Final/SI_Thermal/MeltLikelihoodFromSolidusRatio.m,Figures/SI_Thermal/SupFig26_MeltLikelihoodAnalysis.pdf,rebuilt_verified,
 SI 27,FigureS17_AnisotropyOverlapStats.pdf,,,not_rebuilt,Original script by J. Legre located; final figure was composed by hand
 SI 28,FigureS18_AnisotropyCrossSections.pdf,Final/SI_Anisotropy/AnisotropyGradientCrossSections.m,Figures/SI_Anisotropy/SupFig28_AnisotropyCrossSections.pdf,rebuilt_verified,Markers and gradients match panel by panel; submitted colours went through a CMYK conversion. The PNG is pixel-identical to the manuscript file; the PDF wraps the same PNG at a smaller page size
