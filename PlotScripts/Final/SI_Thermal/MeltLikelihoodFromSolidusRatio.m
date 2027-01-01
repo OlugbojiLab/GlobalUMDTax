@@ -16,7 +16,7 @@
 % minShown; panel (b) shows C4 at every reference value. These are the values and display choices of the
 % submitted figure.
 %
-% Adapted from Jean-Joel Legre's Compare_TModels_Interpretation_P.m (Nov 2024; copy in Provenance/), which
+% Adapted from Jean-Joel Legre's Compare_TModels_Interpretation_P.m (Nov 2024), which
 % grouped the stations by depth band and coloured them by point density. This version groups and colours
 % them by class and reads Tz/Ts from the clustering results table.
 %
@@ -24,7 +24,7 @@
 %   ../../Data/MachineLearningData/rf_global_clustering/results/clustered_data_Neg_CAM22.csv
 %       T_N_solidus_norm_CAM22, T_N_solidus_norm_WINT and the GMM k = 4 labels
 % Output
-%   ../../Figures/SI_Thermal/FigureS5_MeltLikelihoodAnalysis.pdf (+ .png), the file name the SI includes
+%   ../../Figures/SI_Thermal/SupFig26_MeltLikelihoodAnalysis.pdf (+ .png)
 %
 % Run from this folder:  matlab -nodisplay -nosplash -batch "MeltLikelihoodFromSolidusRatio"
 
@@ -120,7 +120,7 @@ for p = 1:2
     xlabel(inset, 'Referencial Value', 'FontSize', fs - 8, 'FontWeight', 'bold');
 end
 
-outBase = fullfile(outDir, 'FigureS5_MeltLikelihoodAnalysis');
+outBase = fullfile(outDir, 'SupFig26_MeltLikelihoodAnalysis');
 exportgraphics(fig, [outBase '.pdf'], 'ContentType', 'vector');
 exportgraphics(fig, [outBase '.png'], 'Resolution', 200);
 fprintf('wrote %s.pdf\n', outBase);

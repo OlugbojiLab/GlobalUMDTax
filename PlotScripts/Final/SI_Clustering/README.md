@@ -5,14 +5,14 @@ stored clustering results and does not refit anything.
 
 | Supplementary Fig. | Output | Shows |
 |---|---|---|
-| 19 | `FigureS7_ClusterValidationMetrics` | Silhouette, Davies–Bouldin and Calinski–Harabasz indices for k = 3–10, CAM22 and WINTERC-G |
-| 20 | `FigureS8_GMMvsKMeansComparison` | GMM and K-means classes in feature space (CAM22) |
-| 21 | `FigureS9_GMMvsAgglomerativeComparison` | GMM and agglomerative classes in feature space (CAM22) |
-| 22 | `FigureS10_TSNEComparisonWINTERC` | The three algorithms in t-SNE space (WINTERC-G) |
-| 23 | `FigureS11_TSNEComparisonCAM22` | The three algorithms in t-SNE space (CAM22) |
-| 24 | `FigureS12_ClusterNumberSensitivity` | GMM at k = 4, 5, 6: t-SNE, contingency tables, adjusted Rand index |
+| 19 | `SupFig19_ClusterValidationMetrics` | Silhouette, Davies–Bouldin and Calinski–Harabasz indices for k = 3–10, CAM22 and WINTERC-G |
+| 20 | `SupFig20_GMMvsKMeansComparison` | GMM and K-means classes in feature space (CAM22) |
+| 21 | `SupFig21_GMMvsAgglomerativeComparison` | GMM and agglomerative classes in feature space (CAM22) |
+| 22 | `SupFig22_TSNEComparisonWINTERC` | The three algorithms in t-SNE space (WINTERC-G) |
+| 23 | `SupFig23_TSNEComparisonCAM22` | The three algorithms in t-SNE space (CAM22) |
+| 24 | `SupFig24_ClusterNumberSensitivity` | GMM at k = 4, 5, 6: t-SNE, contingency tables, adjusted Rand index |
 
-The output names are the file names the SI includes, so a verified output can replace the old file directly.
+Outputs (PDF and PNG) are named by their Supplementary Figure number.
 
 ## Inputs
 

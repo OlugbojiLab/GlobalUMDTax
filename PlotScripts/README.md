@@ -26,8 +26,8 @@ Supplementary 1–29, in the revised manuscript's order). Each row gives:
 | `revision_analysis` | made by a revision-round analysis not yet in this repository |
 | `artwork` | an illustration, not made by code |
 
-Supplementary file names keep the numbers of the submitted SI (e.g. Supplementary Fig. 28 is
-`FigureS18_AnisotropyCrossSections.pdf`); the index maps one to the other.
+Outputs are named by their number in the manuscript (`Fig<N>_`, `SupFig<NN>_`); the `manuscript_file`
+column keeps the file name the journal uses.
 
 ## Getting the code and data
 
@@ -53,8 +53,8 @@ matlab -nodisplay -nosplash -batch "Figure3_Map"
 
 This runs without opening any window. The figure content is exactly that of the manuscript, but the
 image can come out at a different pixel size: MATLAB lays out a figure differently with and without a
-display, and the submitted files were exported from a session with one. Run the same command without
-`-nodisplay`, or from the MATLAB desktop, to match their pixel size.
+display, and the manuscript's figure files were exported from a session with one. Run the same command
+without `-nodisplay`, or from the MATLAB desktop, to match their pixel size.
 
 **Python** (the clustering figures, SI 19–24): Python 3 with numpy, scipy, pandas, matplotlib and
 scikit-learn. See `Final/SI_Clustering/README.md`.
@@ -63,9 +63,9 @@ Main-text figures (details, and the order for Figure 3's three scripts, in
 [`Final/README.md`](Final/README.md)):
 
 - **Figure 1:** `Final/Fig1/Figure1_CRISP_Denoising.m`
-- **Figure 2:** `Final/Fig2/Figure2_FeatureStatsFinal.m`
+- **Figure 2:** `Final/Fig2/Figure2_PhysicalFeatureSpace.m`
 - **Figure 3:** `Final/Fig3/Figure3_Map.m`, then `Figure3_WaveformsKDE.m`, then `Figure3_Composite.m`
-- **Figure 4:** `Final/Fig4/Figure4_TectonicValidation.m` draws the submitted version of Figure 4
+- **Figure 4:** `Final/Fig4/Figure4_ClassMaps.m`
 - **Figure 5:** an illustration; no script
 
 ## Comparing with the manuscript
@@ -101,7 +101,7 @@ PlotScripts/
 │   ├── Fig1/ … Fig4/     #   main-text figures
 │   └── SI_*/             #   Supplementary figures, grouped by topic, each with a README
 ├── Data/                 # inputs, and the MATLAB libraries the scripts use (sources below)
-└── Figures/              # outputs: Global_Study/ for the main text, SI_*/ for the SI
+└── Figures/              # outputs: Fig<N>/ for the main text, SI_*/ for the SI
 ```
 
 ## Data sources
@@ -128,8 +128,8 @@ All data here come from published, openly available studies. Please cite them if
 
 The manuscript was restructured during review: the current Figure 3 was the original Figure 1, and
 the current Figure 4 the original Figure 3. Script names in `Final/` follow the current numbering.
-Supplementary file names keep the numbers of the submitted SI. When in doubt, go by
-`figure_index.csv`, not by file names.
+Outputs are named by their number in the manuscript; `figure_index.csv` gives the file name the
+journal uses for each.
 
 ## Contributing
 

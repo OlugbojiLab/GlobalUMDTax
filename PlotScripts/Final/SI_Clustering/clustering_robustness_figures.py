@@ -2,14 +2,14 @@
 
 Draws six Supplementary Figures from the stored clustering results, with no refitting:
 
-    Supplementary Fig. 19  FigureS7_ClusterValidationMetrics.pdf   validation indices against k, CAM22 and WINTERC-G
-    Supplementary Fig. 20  FigureS8_GMMvsKMeansComparison.pdf      GMM and K-means classes in feature space (CAM22)
-    Supplementary Fig. 21  FigureS9_GMMvsAgglomerativeComparison.pdf  GMM and agglomerative classes in feature space (CAM22)
-    Supplementary Fig. 22  FigureS10_TSNEComparisonWINTERC.pdf     the three algorithms in t-SNE space (WINTERC-G)
-    Supplementary Fig. 23  FigureS11_TSNEComparisonCAM22.pdf       the three algorithms in t-SNE space (CAM22)
-    Supplementary Fig. 24  FigureS12_ClusterNumberSensitivity.pdf  GMM at k = 4, 5, 6: t-SNE, contingency tables, adjusted Rand index
+    Supplementary Fig. 19  SupFig19_ClusterValidationMetrics.pdf   validation indices against k, CAM22 and WINTERC-G
+    Supplementary Fig. 20  SupFig20_GMMvsKMeansComparison.pdf      GMM and K-means classes in feature space (CAM22)
+    Supplementary Fig. 21  SupFig21_GMMvsAgglomerativeComparison.pdf  GMM and agglomerative classes in feature space (CAM22)
+    Supplementary Fig. 22  SupFig22_TSNEComparisonWINTERC.pdf     the three algorithms in t-SNE space (WINTERC-G)
+    Supplementary Fig. 23  SupFig23_TSNEComparisonCAM22.pdf       the three algorithms in t-SNE space (CAM22)
+    Supplementary Fig. 24  SupFig24_ClusterNumberSensitivity.pdf  GMM at k = 4, 5, 6: t-SNE, contingency tables, adjusted Rand index
 
-The file names are the ones the SI includes, so an output can replace the file in the SI's Figures/SI folder.
+The file names give the Supplementary Figure number; the journal's file names are in figure_index.csv.
 
 Inputs (written by ../../Data/MachineLearningData/rf_global_clustering/codes/main.py):
     results/clustered_data_Neg_{CAM22,WINT}.csv    labels for every algorithm and k, and the t-SNE coordinates
@@ -183,7 +183,7 @@ def figure_validation_indices(metrics, outdir):
     fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 1.0), ncol=4, frameon=False,
                columnspacing=2.5)
     fig.tight_layout(rect=(0, 0, 1, 0.965), h_pad=2.2, w_pad=2.5)
-    save(fig, outdir, "FigureS7_ClusterValidationMetrics")
+    save(fig, outdir, "SupFig19_ClusterValidationMetrics")
 
 
 # ----------------------------------------------------------------------------------------------------------------
@@ -295,7 +295,7 @@ def figure_cluster_number(cam, labels, outdir):
     panel_label(ax, "f", x=-0.14, y=1.03)
 
     class_legend(fig, [1, 2, 3, 4, 5, 6])
-    save(fig, outdir, "FigureS12_ClusterNumberSensitivity")
+    save(fig, outdir, "SupFig24_ClusterNumberSensitivity")
     return dict(zip([p[0] for p in pairs], values))
 
 
@@ -323,11 +323,11 @@ def main():
     with plt.rc_context(font_sizes(1.0)):
         figure_validation_indices({"CAM22": cam_metrics, "WINT": wint_metrics}, outdir)
     with plt.rc_context(font_sizes(1.2)):
-        for other, name in (("KMeans", "FigureS8_GMMvsKMeansComparison"),
-                            ("Agglomerative", "FigureS9_GMMvsAgglomerativeComparison")):
+        for other, name in (("KMeans", "SupFig20_GMMvsKMeansComparison"),
+                            ("Agglomerative", "SupFig21_GMMvsAgglomerativeComparison")):
             save(figure_feature_space(cam, labels, other), outdir, name)
-        save(figure_tsne_algorithms(wint, labels, "WINT"), outdir, "FigureS10_TSNEComparisonWINTERC")
-        save(figure_tsne_algorithms(cam, labels, "CAM22"), outdir, "FigureS11_TSNEComparisonCAM22")
+        save(figure_tsne_algorithms(wint, labels, "WINT"), outdir, "SupFig22_TSNEComparisonWINTERC")
+        save(figure_tsne_algorithms(cam, labels, "CAM22"), outdir, "SupFig23_TSNEComparisonCAM22")
     with plt.rc_context(font_sizes(1.15)):
         ari = figure_cluster_number(cam, labels, outdir)
     print("adjusted Rand index:", ", ".join(f"{k} {v:.2f}" for k, v in ari.items()))

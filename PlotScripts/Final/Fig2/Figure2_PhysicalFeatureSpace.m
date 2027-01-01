@@ -1,5 +1,19 @@
-function Figure2_FeatureStatsFinal()
-    clear; close all; clc;
+function Figure2_PhysicalFeatureSpace()
+% Figure 2: four classes of discontinuity in physical feature space.
+%   (a-c) discontinuity depth against attenuation ln(Q^-1), temperature and shear-wave speed perturbation, each with
+%         the distribution of the four classes along its axes;
+%   (d)   the same features in a t-SNE projection, with an ellipse around each class;
+%   (e-h) depth, attenuation, temperature and dVs of each class, CAM22 (dark) against WINTERC-G (light).
+%
+% Inputs
+%   ../../Data/MachineLearningData/rf_global_clustering/results/clustered_data_Neg_CAM22.csv
+%   ../../Data/MachineLearningData/rf_global_clustering/results/clustered_data_Neg_WINT.csv
+%       the stored GMM k = 4 labels, t-SNE coordinates and physical features of every station
+% Output
+%   ../../Figures/Fig2/Fig2_PhysicalFeatureSpace.png
+%
+% Run from this folder:  matlab -nodisplay -nosplash -batch "Figure2_PhysicalFeatureSpace"   (about 30 s)
+    close all;
 
     disp('Loading Clustering Data...');
     res_dir = '../../Data/MachineLearningData/rf_global_clustering/results';
@@ -15,32 +29,34 @@ function Figure2_FeatureStatsFinal()
     PAPER_COLORS = {[0.8, 0.1, 0.1], [0.1, 0.3, 0.8], [0.1, 0.6, 0.3], [0.0, 0.0, 0.0]};
     
     % Font settings for easy tweaking
-    FONTS.axis_label = 20;
-    FONTS.tick_label = 15;
+    % Printed at 0.9\linewidth (5.6 in) from an 18.6-in crop: printed pt = FS x 0.30. Tick labels 15 -> 21 (4.5 -> 6.4 pt),
+    % axis labels 20 -> 22 (6.1 -> 6.7 pt), matching Figs. 3 and 4 (2026-12-28).
+    FONTS.axis_label = 22;
+    FONTS.tick_label = 21;
     FONTS.legend_main = 24;
     FONTS.legend_tsne = 22;
     FONTS.panel_label = 25;
     
     % Canvas: 1400x1100 (Option B)
-    f = figure('Name', 'Figure 2: Feature Stats Final', 'Position', [100, 100, 1400, 1100], 'Color', 'w');
+    f = figure('Name', 'Figure 2: Feature Stats Final', 'Position', [100, 100, 1400, 1100], 'Color', 'w', 'Visible', 'off');
     
     %% Right Panel: Boxplots
     % 38% width allocation. Tightly stacked.
-    w_box = 0.16; h_box = 0.35;
+    w_box = 0.14; h_box = 0.35;   % narrower boxes leave room for the larger y-tick labels
     
     % Bottom Row (keeps x-tick labels)
-    bx3 = axes('Position', [0.62, 0.10, w_box, h_box]);
-    bx4 = axes('Position', [0.81, 0.10, w_box, h_box]);
+    bx3 = axes('Position', [0.645, 0.10, w_box, h_box]);
+    bx4 = axes('Position', [0.845, 0.10, w_box, h_box]);
     % Top Row (no x-tick labels, tightly stacked)
-    bx1 = axes('Position', [0.62, 0.49, w_box, h_box]);
-    bx2 = axes('Position', [0.81, 0.49, w_box, h_box]);
+    bx1 = axes('Position', [0.645, 0.49, w_box, h_box]);
+    bx2 = axes('Position', [0.845, 0.49, w_box, h_box]);
     
     draw_box_panel(bx1, cam, wint, PAPER_TO_ML, PAPER_COLORS, 'Depth (km)', 'Neg_Depth', 'Neg_Depth', 'e', false, FONTS);
     draw_box_panel(bx2, cam, wint, PAPER_TO_ML, PAPER_COLORS, 'Attenuation ln(Q^{-1})', 'logS_AttenuationRF_Neg', 'logS_AttenuationRF_Neg', 'f', false, FONTS);
     draw_box_panel(bx3, cam, wint, PAPER_TO_ML, PAPER_COLORS, 'Temperature (\circC)', 'Temperature_N_CAM22', 'Temperature_N_WINT', 'g', true, FONTS);
     draw_box_panel(bx4, cam, wint, PAPER_TO_ML, PAPER_COLORS, 'Velocity perturbation (dV_s %)', 'dVsCAM22RF_Neg', 'dVsWINTRF_Neg', 'h', true, FONTS);
     
-    lg_ax = axes('Position', [0.62, 0.88, 0.35, 0.05], 'Visible', 'off');
+    lg_ax = axes('Position', [0.645, 0.88, 0.34, 0.05], 'Visible', 'off');
     h_cam = patch(lg_ax, nan, nan, [0.5 0.5 0.5], 'FaceAlpha', 0.85, 'EdgeColor', 'none');
     h_wint = patch(lg_ax, nan, nan, [0.5 0.5 0.5], 'FaceAlpha', 0.30, 'EdgeColor', 'none');
     legend(lg_ax, [h_cam, h_wint], {'CAM22', 'WINTERC-G'}, 'Location', 'north', 'Orientation', 'horizontal', 'FontSize', FONTS.legend_main, 'Box', 'off');
@@ -49,7 +65,8 @@ function Figure2_FeatureStatsFinal()
     % 1:1 Aspect ratio, vertically expanded to close the gap.
     % 50% Height (0.50). In 1100px canvas = 550px.
     % 550px / 1400px width = 0.392 width.
-    ax_tsne = axes('Position', [0.104, 0.10, 0.392, 0.50]); hold(ax_tsne, 'on');
+    % slightly shorter than before: room for the two-line labels above
+    ax_tsne = axes('Position', [0.104, 0.10, 0.392, 0.475]); hold(ax_tsne, 'on');
     h_clusters = gobjects(4, 1);
     for p = 1:4
         ml_id = PAPER_TO_ML(p); idx_clust = (cam.GMM_k4 == ml_id);
@@ -82,24 +99,28 @@ function Figure2_FeatureStatsFinal()
 
     %% Left Panel Top: Joint KDE Scatters
     % Pulled down to Y=0.66 to close vertical gap with t-SNE.
-    w_kde = 0.15; h_kde = 0.20; y_kde = 0.66; 
+    w_kde = 0.135; h_kde = 0.20; y_kde = 0.685; gk = 0.03;   % wider gaps so adjacent end ticks do not touch
     
-    xA = 0.05;
+    xA = 0.06;
     ax_mA = axes('Position', [xA, y_kde, w_kde, h_kde]); ax_tA = axes('Position', [xA, y_kde + h_kde + 0.01, w_kde, 0.05]);
-    plotjointkde(ax_mA, ax_tA, [], cam.logS_AttenuationRF_Neg, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, 'Attenuation ln(Q^{-1})', 'Depth (km)', 'a', FONTS);
+    plotjointkde(ax_mA, ax_tA, [], cam.logS_AttenuationRF_Neg, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, {'Attenuation', 'ln(Q^{-1})'}, 'Depth (km)', 'a', FONTS);
         
-    xB = xA + w_kde + 0.02; ax_mB = axes('Position', [xB, y_kde, w_kde, h_kde]); ax_tB = axes('Position', [xB, y_kde + h_kde + 0.01, w_kde, 0.05]);
-    plotjointkde(ax_mB, ax_tB, [], cam.Temperature_N_CAM22, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, 'Temperature (\circC)', '', 'b', FONTS);
+    xB = xA + w_kde + gk; ax_mB = axes('Position', [xB, y_kde, w_kde, h_kde]); ax_tB = axes('Position', [xB, y_kde + h_kde + 0.01, w_kde, 0.05]);
+    plotjointkde(ax_mB, ax_tB, [], cam.Temperature_N_CAM22, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, {'Temperature', '(\circC)'}, '', 'b', FONTS);
         
-    xC = xB + w_kde + 0.02; ax_mC = axes('Position', [xC, y_kde, w_kde, h_kde]); ax_tC = axes('Position', [xC, y_kde + h_kde + 0.01, w_kde, 0.05]);
+    xC = xB + w_kde + gk; ax_mC = axes('Position', [xC, y_kde, w_kde, h_kde]); ax_tC = axes('Position', [xC, y_kde + h_kde + 0.01, w_kde, 0.05]);
     ax_rC = axes('Position', [xC + w_kde + 0.005, y_kde, 0.025, h_kde]);
-    plotjointkde(ax_mC, ax_tC, ax_rC, cam.dVsCAM22RF_Neg, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, 'Velocity perturbation (dV_s %)', '', 'c', FONTS);
+    plotjointkde(ax_mC, ax_tC, ax_rC, cam.dVsCAM22RF_Neg, cam.Neg_Depth, cam.GMM_k4, PAPER_TO_ML, PAPER_COLORS, {'Velocity perturbation', '(dV_s %)'}, '', 'c', FONTS);
     
     linkaxes([ax_mA, ax_mB, ax_mC], 'y');
+    % same depth range and ticks as box panel (e); explicit x ticks so end labels of adjacent panels do not collide
+    ylim(ax_mA, [45 305]); ylim(ax_rC, [45 305]); yticks(ax_mA, 50:50:300);
+    xticks(ax_mA, -7:1:-4); xticks(ax_mB, [0 750 1500]); xticks(ax_mC, -5:5:5);
+    set([ax_mA, ax_mB, ax_mC], 'XTickLabelRotation', 0);
     
     %% Save
-    out_dir = '../../Figures/Global_Study'; if ~isfolder(out_dir), mkdir(out_dir); end
-    out_file = fullfile(out_dir, 'Figure2_FeatureStatsFinal.png'); exportgraphics(f, out_file, 'Resolution', 300);
+    out_dir = '../../Figures/Fig2'; if ~isfolder(out_dir), mkdir(out_dir); end
+    exportgraphics(f, fullfile(out_dir, 'Fig2_PhysicalFeatureSpace.png'), 'Resolution', 300);
 end
 
 % Include helpers...

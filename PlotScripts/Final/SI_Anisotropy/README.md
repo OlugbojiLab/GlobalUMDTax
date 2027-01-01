@@ -2,9 +2,9 @@
 
 | Supplementary Fig. | Script | Output |
 |---|---|---|
-| 28 | `AnisotropyGradientCrossSections.m` | `FigureS18_AnisotropyCrossSections` |
+| 28 | `AnisotropyGradientCrossSections.m` | `SupFig28_AnisotropyCrossSections` |
 
-The output name is the file name the SI includes. Outputs (PDF and PNG) go to `../../Figures/SI_Anisotropy/`.
+Outputs (PDF and PNG) go to `../../Figures/SI_Anisotropy/`, named by their Supplementary Figure number.
 
 Run from this folder (about 10 minutes, mostly the 3-D interpolation):
 
@@ -36,8 +36,8 @@ dφ/dz, in 3DLGL-TPESv.
 
 ## Provenance
 
-Adapted from Jean-Joel Legre's `Final_GlobalRF_Figure3_S14_AnisotropyTransect.m` (Oct 2025). A copy, unchanged apart from one redacted local path, is
-in `Provenance/`. The computation is unchanged:
+Adapted from Jean-Joel Legre's `Final_GlobalRF_Figure3_S14_AnisotropyTransect.m` (Oct 2025). The
+computation is unchanged:
 - interpolation to 0.5° and 10 km;
 - the depth gradient;
 - the ten transects and the projection of stations onto them.

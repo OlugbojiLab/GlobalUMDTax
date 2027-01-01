@@ -2,10 +2,10 @@
 
 | Supplementary Fig. | Script | Output |
 |---|---|---|
-| 6 | `DiscontinuityTemperatureVsSolidi.m` | `FigureS6_PTConditionsSolidus` |
-| 26 | `MeltLikelihoodFromSolidusRatio.m` | `FigureS5_MeltLikelihoodAnalysis` |
+| 6 | `DiscontinuityTemperatureVsSolidi.m` | `SupFig06_PTConditionsSolidus` |
+| 26 | `MeltLikelihoodFromSolidusRatio.m` | `SupFig26_MeltLikelihoodAnalysis` |
 
-The output names are the file names the SI includes. Outputs (PDF and PNG) go to `../../Figures/SI_Thermal/`.
+Outputs (PDF and PNG) go to `../../Figures/SI_Thermal/`, named by their Supplementary Figure number.
 
 Run each from this folder:
 
@@ -41,11 +41,12 @@ whose CAM22 Tz/Ts reaches the three reference values:
 
 ## Provenance
 
-Both scripts are adapted from Jean-Joel Legre's scripts. Unmodified copies are in `Provenance/`.
-- `Final_Figure_CompareSolidi.m` (Nov 2025). Joel coloured the stations by the earlier hypothesis labels. Here they
-  are coloured by class, and the legend shows one circle per class.
-- `Compare_TModels_Interpretation_P.m` (Nov 2024). Joel grouped the stations by depth band and coloured them by point
-  density. Here they are grouped and coloured by class.
+Both scripts are adapted from Jean-Joel Legre's scripts:
+- `Final_Figure_CompareSolidi.m` (Nov 2025), for SI 6;
+- `Compare_TModels_Interpretation_P.m` (Nov 2024), for SI 26.
+
+Legre coloured the stations by his earlier hypothesis labels, or by depth band and point density. Here
+they are grouped and coloured by class, and the legend shows one circle per class.
 
 The code that drew the submitted versions (May 2026) was not kept. These scripts were rebuilt by comparing their
 output with the submitted PDFs side by side (2027-01-01).

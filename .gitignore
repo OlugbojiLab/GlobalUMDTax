@@ -14,15 +14,8 @@ PlotScripts/Data/EarthByte_Craton_Boundaries/
 # Exploratory and superseded code stays local (kept in git history before 2027-01-01)
 PlotScripts/Draft/
 PlotScripts/Archive/
-# Main-text outputs: only those the Final/ scripts write
-PlotScripts/Figures/Global_Study/*
-!PlotScripts/Figures/Global_Study/Figure1_CRISP_Denoising.png
-!PlotScripts/Figures/Global_Study/Figure2_FeatureStatsFinal.png
-!PlotScripts/Figures/Global_Study/Figure3_Composite.png
-!PlotScripts/Figures/Global_Study/Figure3_Map.png
-!PlotScripts/Figures/Global_Study/Figure3_Map_USInset.png
-!PlotScripts/Figures/Global_Study/Figure3_WaveformsKDE.png
-!PlotScripts/Figures/Global_Study/Figure4_TectonicValidation.png
+# The US inset Figure3_Map.m writes is not a manuscript figure
+PlotScripts/Figures/Fig3/Figure3_Map_USInset.png
 # Other local output folders
 PlotScripts/Figures/ForPub/
 PlotScripts/Figures/Ideas4Chap4/

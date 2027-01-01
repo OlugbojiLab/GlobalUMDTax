@@ -9,8 +9,8 @@
 %           matched to an anisotropy-gradient peak, open circles are unmatched. Squares along the top show the
 %           regionalization at each station.
 %
-% Adapted from Jean-Joel Legre's Final_GlobalRF_Figure3_S14_AnisotropyTransect.m (Oct 2025; copy in
-% Provenance/). The computation is unchanged: interpolation to 0.5 deg and 10 km, the gradient, the transects
+% Adapted from Jean-Joel Legre's Final_GlobalRF_Figure3_S14_AnisotropyTransect.m (Oct 2025). The computation is
+% unchanged: interpolation to 0.5 deg and 10 km, the gradient, the transects
 % and the station projection. Changes: paths point into the repository, the dVs figure the original also drew
 % is left out, and the map and the cross-sections are drawn in one figure, as submitted.
 %
@@ -22,7 +22,7 @@
 %   ../../Data/ContinentCoastlines/ne_110m_coastline/ne_110m_coastline.shp       Natural Earth
 %   ../../Data/m_map, ../../Data/slanCM, and projection.m in this folder
 % Output
-%   ../../Figures/SI_Anisotropy/FigureS18_AnisotropyCrossSections.pdf (+ .png), the file name the SI includes
+%   ../../Figures/SI_Anisotropy/SupFig28_AnisotropyCrossSections.pdf (+ .png)
 %
 % Run from this folder:  matlab -nodisplay -nosplash -batch "AnisotropyGradientCrossSections"
 
@@ -212,7 +212,7 @@ for it_s = 1:size(transects, 1)
     box(ax, 'on');
 end
 
-outBase = fullfile(outDir, 'FigureS18_AnisotropyCrossSections');
+outBase = fullfile(outDir, 'SupFig28_AnisotropyCrossSections');
 % The PNG is the master: 150 dpi on this 20-inch-wide figure is about 600 dpi at the SI's print width.
 % The PDF wraps that PNG: a vector PDF export did not finish in 45 min, and an image-PDF export of the full figure
 % comes out blank without a display, while a figure holding only the image exports correctly (2027-01-01).

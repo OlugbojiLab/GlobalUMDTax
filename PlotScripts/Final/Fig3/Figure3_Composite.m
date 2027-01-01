@@ -2,7 +2,7 @@ function Figure3_Composite()
 % Composites Figure 3 from its two independently-generated pieces:
 %   (a) the world map + legend      -> Figure3_Map.m
 %   (b-g) the 2x3 waveform/KDE grid -> Figure3_WaveformsKDE.m
-% Both must already have been run (their PNGs live in ../../Figures/Global_Study/).
+% Both must already have been run (their PNGs live in ../../Figures/Fig3/).
 %
 % The panel grid is shifted up to overlap the map's south-pole/Antarctica
 % region (blank of any station data) rather than leaving a plain gap --
@@ -10,9 +10,9 @@ function Figure3_Composite()
 % and a white pad is added to the panel's top edge first so the paste can
 % never clip real content (title text) in either source image.
 
-    out_dir = '../../Figures/Global_Study';
-    map_img = imread(fullfile(out_dir, 'Figure3_Map.png'));
-    panel_img = imread(fullfile(out_dir, 'Figure3_WaveformsKDE.png'));
+    out_dir = '../../Figures/Fig3';
+    map_img = imread(fullfile(out_dir, 'Fig3_Map.png'));
+    panel_img = imread(fullfile(out_dir, 'Fig3_WaveformsKDE.png'));
     map_gray = rgb2gray(map_img);
 
     [h_map, w_map, ~] = size(map_img);
@@ -39,7 +39,7 @@ function Figure3_Composite()
     region(is_content) = panel_padded(is_content);
     composite(paste_start:paste_start+panel_h-1, :, :) = region;
 
-    out_file = fullfile(out_dir, 'Figure3_Composite.png');
+    out_file = fullfile(out_dir, 'Fig3_ReclassifyingContinentalLayering.png');
     imwrite(composite, out_file);
     fprintf('Saved %s (overlap=%dpx, map:panel = %.0f:%.0f)\n', out_file, overlap, ...
         100*(h_map-overlap)/composite_h, 100*panel_h/composite_h);

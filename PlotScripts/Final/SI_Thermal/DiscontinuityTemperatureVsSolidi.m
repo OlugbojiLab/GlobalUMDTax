@@ -12,7 +12,7 @@
 %   with pressure converted to depth as P / (rho g), rho = 3300 kg/m3, g = 9.81 m/s2.
 % The Katz and Green curves of the same kind share a colour and nearly coincide, so each reads as a single line.
 %
-% Adapted from Jean-Joel Legre's Final_Figure_CompareSolidi.m (Nov 2025; copy in Provenance/). Changes:
+% Adapted from Jean-Joel Legre's Final_Figure_CompareSolidi.m (Nov 2025). Changes:
 % stations are coloured by the manuscript classes C1-C4 instead of the earlier hypothesis labels, the
 % stations come from the clustering results table, and the legend shows one circle per class.
 %
@@ -21,7 +21,7 @@
 %       depth, temperature, discontinuity type and the GMM k = 4 labels for each thermal model
 %   ../../Data/MantleSolidi/*.csv   the solidus tables above
 % Output
-%   ../../Figures/SI_Thermal/FigureS6_PTConditionsSolidus.pdf (+ .png), the file name the SI includes
+%   ../../Figures/SI_Thermal/SupFig06_PTConditionsSolidus.pdf (+ .png)
 %
 % Run from this folder:  matlab -nodisplay -nosplash -batch "DiscontinuityTemperatureVsSolidi"
 
@@ -111,7 +111,7 @@ for p = 1:2
     end
 end
 
-outBase = fullfile(outDir, 'FigureS6_PTConditionsSolidus');
+outBase = fullfile(outDir, 'SupFig06_PTConditionsSolidus');
 exportgraphics(fig, [outBase '.pdf'], 'ContentType', 'vector');
 exportgraphics(fig, [outBase '.png'], 'Resolution', 200);
 fprintf('wrote %s.pdf\n', outBase);

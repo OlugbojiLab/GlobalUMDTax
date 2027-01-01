@@ -94,9 +94,9 @@ function Figure1_CRISP_Denoising()
 
     %% 3. Export
     drawnow;
-    out_dir = '../../Figures/Global_Study';
+    out_dir = '../../Figures/Fig1';
     if ~exist(out_dir, 'dir'); mkdir(out_dir); end
-    out_file = fullfile(out_dir, 'Figure1_CRISP_Denoising.png');
+    out_file = fullfile(out_dir, 'Fig1_CRISPRFDenoising.png');
     exportgraphics(f, out_file, 'Resolution', 300);
     fprintf('Saved %s\n', out_file);
 end
