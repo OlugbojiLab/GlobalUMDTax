@@ -48,12 +48,13 @@ it with its own folder as MATLAB's current folder:
 
 ```
 cd PlotScripts/Final/Fig3
-matlab -nosplash -batch "Figure3_Map"
+matlab -nodisplay -nosplash -batch "Figure3_Map"
 ```
 
-Run with a display (as above, or from the MATLAB desktop) to get pixel-identical output. With
-`-nodisplay`, MATLAB lays figures out at a different pixel size: the content is the same, but the
-image dimensions differ.
+This runs without opening any window. The figure content is exactly that of the manuscript, but the
+image can come out at a different pixel size: MATLAB lays out a figure differently with and without a
+display, and the submitted files were exported from a session with one. Run the same command without
+`-nodisplay`, or from the MATLAB desktop, to match their pixel size.
 
 **Python** (the clustering figures, SI 19–24): Python 3 with numpy, scipy, pandas, matplotlib and
 scikit-learn. See `Final/SI_Clustering/README.md`.

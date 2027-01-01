@@ -26,7 +26,7 @@
 % Output
 %   ../../Figures/SI_Thermal/FigureS5_MeltLikelihoodAnalysis.pdf (+ .png), the file name the SI includes
 %
-% Run from this folder:  matlab -nosplash -batch "MeltLikelihoodFromSolidusRatio"
+% Run from this folder:  matlab -nodisplay -nosplash -batch "MeltLikelihoodFromSolidusRatio"
 
 clear; close all;
 set(groot, 'defaultAxesFontName', 'Arial', 'defaultTextFontName', 'Arial', 'defaultLegendFontName', 'Arial');

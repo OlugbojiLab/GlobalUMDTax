@@ -6,11 +6,11 @@
 
 The output name is the file name the SI includes. It goes to `../../Figures/SI_Subduction/`.
 
-Run from this folder, with a display for pixel-identical output:
+Run from this folder:
 
 ```
 cd PlotScripts/Final/SI_Subduction
-matlab -nosplash -batch "C4SubductionCorrelation"
+matlab -nodisplay -nosplash -batch "C4SubductionCorrelation"
 ```
 
 ## What the figure shows
@@ -34,8 +34,8 @@ per continent, the share of C4 stations near subduction with the share expected 
 ## Check against the submitted figure (2027-01-01)
 
 Run with a display, the output is pixel-identical to the submitted `FigureS20_C4SubductionCorrelation.png`
-(0 of 9,771,190 pixels differ), so the saved coastlines are the ones the figure was made with. With
-`-nodisplay` the content is the same but the image is laid out at a different size.
+(0 of 9,771,190 pixels differ), so the saved coastlines are the ones the figure was made with. Run headless
+(`-nodisplay`), the content is the same but the image is laid out at a different size.
 
 This script was previously `Final/Figure4_DeepStructureCratonLAB.m`, a name left from an earlier figure
 numbering; it was moved here, renamed, and given the helper it needs.

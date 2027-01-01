@@ -24,7 +24,7 @@
 % Output
 %   ../../Figures/SI_Anisotropy/FigureS18_AnisotropyCrossSections.pdf (+ .png), the file name the SI includes
 %
-% Run from this folder:  matlab -nosplash -batch "AnisotropyGradientCrossSections"
+% Run from this folder:  matlab -nodisplay -nosplash -batch "AnisotropyGradientCrossSections"
 
 clear; close all;
 set(groot, 'defaultAxesFontName', 'Arial', 'defaultTextFontName', 'Arial', 'defaultLegendFontName', 'Arial');
@@ -214,13 +214,14 @@ end
 
 outBase = fullfile(outDir, 'FigureS18_AnisotropyCrossSections');
 % The PNG is the master: 150 dpi on this 20-inch-wide figure is about 600 dpi at the SI's print width.
-% A vector PDF export did not finish in 45 min, and MATLAB's image-PDF export comes out blank offscreen
-% (2027-01-01), so on macOS the PDF is the PNG wrapped by sips (embedded as is, no re-rendering).
+% The PDF wraps that PNG: a vector PDF export did not finish in 45 min, and an image-PDF export of the full figure
+% comes out blank without a display, while a figure holding only the image exports correctly (2027-01-01).
 exportgraphics(fig, [outBase '.png'], 'Resolution', 150);
-fprintf('wrote %s.png\n', outBase);
-if ismac
-    [st, msg] = system(sprintf('sips -s format pdf "%s.png" --out "%s.pdf"', outBase, outBase));
-    if st == 0, fprintf('wrote %s.pdf\n', outBase); else, warning('PDF not written: %s', msg); end
-else
-    fprintf('PDF not written (needs macOS sips); convert the PNG with any tool that embeds it unchanged.\n');
-end
+img = imread([outBase '.png']);
+[h, w, ~] = size(img);
+wrap = figure('Visible', 'off', 'Units', 'pixels', 'Position', [0 0 w h] / 4);
+wrapAx = axes(wrap, 'Position', [0 0 1 1]);
+image(wrapAx, img); axis(wrapAx, 'image', 'off');
+exportgraphics(wrapAx, [outBase '.pdf'], 'ContentType', 'image', 'Resolution', 300);
+close(wrap);
+fprintf('wrote %s.png and .pdf\n', outBase);

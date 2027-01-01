@@ -23,7 +23,7 @@
 % Output
 %   ../../Figures/SI_Thermal/FigureS6_PTConditionsSolidus.pdf (+ .png), the file name the SI includes
 %
-% Run from this folder:  matlab -nosplash -batch "DiscontinuityTemperatureVsSolidi"
+% Run from this folder:  matlab -nodisplay -nosplash -batch "DiscontinuityTemperatureVsSolidi"
 
 clear; close all;
 set(groot, 'defaultAxesFontName', 'Arial', 'defaultTextFontName', 'Arial', 'defaultLegendFontName', 'Arial');

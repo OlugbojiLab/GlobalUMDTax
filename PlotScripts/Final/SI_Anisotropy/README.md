@@ -10,7 +10,7 @@ Run from this folder (about 10 minutes, mostly the 3-D interpolation):
 
 ```
 cd PlotScripts/Final/SI_Anisotropy
-matlab -nosplash -batch "AnisotropyGradientCrossSections"
+matlab -nodisplay -nosplash -batch "AnisotropyGradientCrossSections"
 ```
 
 ## What the figure shows
@@ -60,6 +60,6 @@ Two differences are styling:
   conversion, so the submitted file went through one (the figure was finished in Illustrator). The script keeps the
   original code's `'r'` and `'b'`.
 
-The PNG (150 dpi, about 600 dpi at the SI's print width) is the master. A vector PDF export did not finish in 45
-minutes, and MATLAB's image-PDF export comes out blank when run without a display, so on macOS the script wraps the
-PNG in a PDF with `sips`. Elsewhere it writes the PNG only.
+The PNG (150 dpi, about 600 dpi at the SI's print width) is the master, and the PDF wraps it. A vector PDF export
+did not finish in 45 minutes, and an image-PDF export of the full figure comes out blank without a display, so the
+script exports the PNG, then draws it alone in a hidden figure and exports that as the PDF.

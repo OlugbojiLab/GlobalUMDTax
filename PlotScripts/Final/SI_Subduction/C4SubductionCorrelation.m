@@ -15,7 +15,7 @@
 % Output
 %   ../../Figures/SI_Subduction/FigureS20_C4SubductionCorrelation.png, the file name the SI includes
 %
-% Run from this folder:  matlab -nosplash -batch "C4SubductionCorrelation"
+% Run from this folder:  matlab -nodisplay -nosplash -batch "C4SubductionCorrelation"
 clear; clc; close all;
 
 addpath('../../Data/m_map');

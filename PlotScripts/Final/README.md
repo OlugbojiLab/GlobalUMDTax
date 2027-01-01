@@ -11,10 +11,10 @@ Each script uses relative paths written for a script two levels below `PlotScrip
 
 ```
 cd PlotScripts/Final/Fig3
-matlab -nosplash -batch "Figure3_Map"
+matlab -nodisplay -nosplash -batch "Figure3_Map"
 ```
 
-Run with a display for pixel-identical output (see `../README.md`). Main-text outputs go to
+Headless runs give the manuscript's content; pixel sizes can differ from the submitted files (see `../README.md`). Main-text outputs go to
 `PlotScripts/Figures/Global_Study/`; each `SI_*` folder writes to `PlotScripts/Figures/SI_*` of the
 same name.
 
