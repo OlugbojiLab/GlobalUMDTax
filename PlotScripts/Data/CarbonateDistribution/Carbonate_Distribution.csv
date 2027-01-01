@@ -1,0 +1,598 @@
+﻿ID Number ,Long,Lat,Age_WK_2008,Age for distribution,Age,Age Error,Method(Target),Method(System),Method(Rock type),Method(Technique),Locality,Country,Continent
+1,3.233,23.617,1994,1994,1994,-1.294117647,Zircon,U-Pb,Carbonatite,-,In'Ouzzal,Algeria,Africa
+2,14.183,-11.2,,,,,,,,,Cuacra,Angola,Africa
+3,14.433,-11.683,92,0.65,0.65,0.15,Apatite,(U-Th-Sm)/He,Aillikite lavas,-,Catanda,Angola,Africa
+4,16.25,-11.9,,,,,,,,,Capuia,Angola,Africa
+5,15.95,-12.15,,,,,,,,,Bailundo,Angola,Africa
+6,15.033,-12.183,119,,,,,,,,Monte Verde,Angola,Africa
+7,15.267,-12.517,,,,,,,,,Coola,Angola,Africa
+8,15.783,-12.683,,,,,,,,,Chianga,Angola,Africa
+9,15.217,-12.917,,,,,,,,,Longonjo,Angola,Africa
+10,13.967,-14.267,,,,,,,,,Bonga,Angola,Africa
+11,13.883,-14.317,133,130.8,130.8,1.4,Feldspar and mica,Rb-Sr,-,-,Tchivira,Angola,Africa
+12,16.183,-14.217,,,,,,,,,Capunda,Angola,Africa
+13,12.933,-16.3,,,,,,,,,Virulundo,Virulundo,Africa
+14,11.8,-16.917,,,,,,,,,Monte Vermelho,Angola,Africa
+15,13.667,-17.183,,,,,,,,,Lupongola,Angola,Africa
+16,29.55,-2.867,583,705.5,705.5,4.5,Zircon,U–Pb,Carbonatite,LA–ICP–MS,Matongo-Bandaga,Burundi,Africa
+17,29.533,0.85,,,,,,,,,Monbadio,Congo (D.R.),Africa
+18,29.283,0.6,,,,,,,,,Bingo,Congo (D.R.),Africa
+19,29.15,-0.983,822,822,822,120,Whole rock,Rb-Sr,-,-,Lueshe,Congo (D.R.),Africa
+20,29.3,-1.083,803,803,803,22,Whole rock,Rb-Sr,-,-,Kirumba,Congo (D.R.),Africa
+21,34.333,28.2,,605,605,13,Zircon,U-Pb,Albitite,SIMS,Tarr Complex,Egypt,Africa
+22,34.65,28.133,87,87,87,,Whole rock,Rb-Sr; K-Ar,syenite,-,El Kahfa,Egypt,Africa
+23,33.633,23.733,,,,,,,,,Tarbtie - South,Egypt,Africa
+24,34.95,22.85,137.5,137.5,137.5,,"Whole rock, Titanite","K-Ar, fission-track",Nepheline syenite and gabbro,-,Nigrub el Fogani,Egypt,Africa
+25,34.467,22.7,146,146,146,,"Whole rock, -","K-Ar, Rb-Sr","Nepheline syenite, -",-,El Naga,Egypt,Africa
+26,33.617,22.05,131.6,131.6,131.6,10,Whole rock,Rb-Sr,Quartz syenite,-,Mansouri,Egypt,Africa
+27,10.583,-0.75,600,600,600,13,Phlogopite,K-Ar,Carbonatite,-,Mabounie,Gabon,Africa
+28,13.3,0.133,2143,2143,2143,-,-,-,-,-,"N,Goutou",Gabon,Africa
+29,34.15,-0.567,28,28,38-17.5,,Pyroxene and biotite,K-Ar,Silicate rock,-,Kisingiri and Rangwa,Kenya,Africa
+30,34.383,-0.483,14.3,14.3,16.5-12.1,,Biotite,K-Ar,Sövite,-,Wasaki Peninsula,Kenya,Africa
+31,34.4,-0.483,14.5,14.5,18.3-10.6,,Whole rock,K-Ar,Phonolite,-,Nyamaji,Kenya,Africa
+32,34.367,-0.55,7.5,7.5,11-4.1,,"Whole rock, nepheline and biotite",K-Ar,-,-,North and South Ruri,Kenya,Africa
+33,34.5,-0.383,6.6,6.6,12-1.3,,Whole rock and biotite,K-Ar,-,-,Homa Mountain,Kenya,Africa
+34,35.167,-0.183,,22,22,,-,-,-,-,Buru Hill,Kenya,Africa
+35,35.333,-0.067,12.6,12.6,19.9-5.5,,Whole rock and biotite,K-Ar,-,-,Tinderet and Londiani,Kenya,Africa
+36,36.1,-2.15,2,2,2,0.05,Whole rock and biotite,K-Ar,Phonolitic nephelinite,-,Shombole,Kenya,Africa
+37,39.25,-4.467,,,,,,,,,Mrima,Kenya,Africa
+38,23.667,22.25,27.6,27.6,27.6,,Whole rock,K-Ar,Nephelinite and basanite,-,Unnamed,Libya,Africa
+39,34.917,-15.117,123,123,123,6,Phlogopite,K-Ar,Carbonatite,-,Kangankunde,Malawi,Africa
+40,35.067,-15.083,,,,,,,,,Nailuwe,Malawi,Africa
+41,35.133,-15.167,,,,,,,,,Utale,Malawi,Africa
+42,34.917,-15.267,,,,,,,,,Palula,Malawi,Africa
+43,34.917,-15.283,,,,,,,,,Kapiri area,Malawi,Africa
+44,34.95,-15.317,,,,,,,,,Kanono,Malawi,Africa
+45,34.717,-15.417,,,,,,,,,Nsengwa,Malawi,Africa
+46,35.6,-15.283,,,,,,,,,Python Island,Malawi,Africa
+47,35.6,-15.333,130.9,130.9,130.9,,"Biotite, titanite and zircon","K-Ar, fission-track ","Sövite, nepheline syenite",-,Chilwa Island,Malawi,Africa
+48,35.8,-15.533,133,133,133,7,Biotite ,K-Ar,Sövite,-,Tundulu,Malawi,Africa
+49,35.75,-15.6,,,,,,,,,Nkalonje,Malawi,Africa
+50,35.667,-15.667,,,,,,,,,Bangala,Malawi,Africa
+51,35.8,-15.7,,132.9,132.9,6.7,Zircon,U-Pb,carbonatite,LA-MC-ICP-MS,Mauze and Songwe,Malawi,Africa
+52,35.583,-15.817,,,,,,,,,Namangali,Malawi,Africa
+53,0,20.5,262,262,262,,"Whole rock, whole rock","U-Pb, Rb-Sr ",-,-,Adrar Tadhak,Mali,Africa
+54,0.083,20.217,,,,,,,,,Tekawelt,Mali,Africa
+55,0.067,20.183,,,,,,,,,Adiounedj,Mali,Africa
+56,0.1,20.15,,,,,,,,,In Imanal,Mali,Africa
+57,0.05,20.067,,,,,,,,,Anezrouf,Mali,Africa
+58,0.1,20.067,,,,,,,,,In Amadial,Mali,Africa
+59,-11.367,21.067,85,99,99,5,Apatite,Fission-track,Carbonatite,-,Richat Dome,Mauritania,Africa
+60,-14.533,19.783,,,,,,,,,Tabrinkout,Mauritania,Africa
+61,-14.6,19.717,,,,,,,,,Akjoujt,Mauritania,Africa
+62,-14.617,19.667,,,,,,,,,Legleitat,Mauritania,Africa
+63,3.1,34.417,57,57,57,3,Biotite,K-Ar,Aiounite,-,Taourirt area,Morocco,Africa
+64,-4.65,32.567,43,39,39,2,Feldspar,K-Ar,Nephelinitic dykes,-,Tamazert,Morocco,Africa
+65,36.183,-12.383,,,,,,,,,Luicuisse,Mozambique,Africa
+66,36.317,-12.75,,,,,,,,,Unnamed,Mozambique,Africa
+67,36.183,-14.233,,,,,,,,,Unnamed,Mozambique,Africa
+68,31.267,-15.533,,,,,,,,,Cone Negose,Mozambique,Africa
+69,30.45,-15.4,,,,,,,,,Lualadzi,Mozambique,Africa
+70,34.133,-16.2,,,,,,,,,Chandava,Mozambique,Africa
+71,34.1,-16.2,,,,,,,,,Buzimuana,Mozambique,Africa
+72,34.083,-16.317,,,,,,,,,Muambe,Mozambique,Africa
+73,34.067,-19.25,,,,,,,,,"Xiluvo, Cura and Nharuchonga",Mozambique,Africa
+74,13.767,-17.3,,,,,,,,,Kakumangua,Namibia,Africa
+75,13.817,-17.333,749,1130,1140-1120,,Pyrochlore,U-Pb,Carbonatite,-,Swartbooisdrif,Namibia,Africa
+76,13.5,-17.55,,1184,1184,10,Zircon,U-Pb,Sovite,SIMS,Epembe,Namibia,Africa
+77,12.083,-18.45,,,,,,,,,Agate Mountain,Namibia,Africa
+78,16.767,-20.033,126.6,126.6,126.6,7.3,Mineral,Rb-Sr,-,-,Okorusu,Namibia,Africa
+79,16.25,-20.767,,,,,,,,,Ondurakorume,Namibia,Africa
+80,16.117,-20.8,163.2,163.2,172.8-153.6,,Biotite,K-Ar,Sövite,-,Kalkfeld,Namibia,Africa
+81,16.017,-20.883,,,,,,,,,Osongombo,Namibia,Africa
+82,14.75,-20.35,746,765,765,16,Xenotime-(Y),U-Pb,Carbonatite,LA-ICP-MS,Oas and Lofdal,Namibia,Africa
+83,15.25,-20.767,,,,,,,,,Kwaggaspan,Namibia,Africa
+84,14.183,-21.383,134,134,150-125.5,,"Whole rock and mineral, biotite, mineral","Rb-Sr, Ar-Ar, Rb-Sr ",Gabbro,-,Messum,Namibia,Africa
+85,15.317,-21.967,500,548,548,4,Monazite,U-Pb,Carbonatite,LA-Q-ICP-MS,Eureka,Namibia,Africa
+86,17.1,-21.917,,837,837,60/-49,Titanite,U-Pb,Clinopyroxenites,TIMS,Otjisazu,Namibia,Africa
+87,17.8,-25.15,,,,,,,,,Gibeon,Namibia,Africa
+88,17.833,-25.867,72.5,77,77,2,Phlogopite,K-Ar,"peridotite at Blue
+Hills",-,Gross Brukkaros,Namibia,Africa
+89,16.017,-26.467,48.9,48.9,48.9,,"Biotite, biotite","K-Ar, Rb-Sr","Sövite, sövite",-,Dicker Willem,Namibia,Africa
+90,15.883,-26.583,,,,,,,,,Keishohe,Namibia,Africa
+91,15.783,-26.85,,,,,,,,,Teufelskuppe,Namibia,Africa
+92,15.567,-26.9,,,,,,,,,Kaukausib,Namibia,Africa
+93,15.717,-27.933,37,37,37,,Whole rock,K-Ar,Phonolite,-,Chamais,Namibia,Africa
+94,16.267,-28.333,,,,,,,,,Karingarab,Namibia,Africa
+95,17.417,-28.167,514,514,514,26,Whole rock,Rb-Sr,-,-,Grootpenseiland（Marinkas Kwela）,Namibia,Africa
+96,18,-28.083,,,,,,,,,Grunau,Namibia,Africa
+97,18.517,-27.583,,,,,,,,,Mickberg,Namibia,Africa
+98,18.683,-27.667,,,,,,,,,Weltevrede,Namibia,Africa
+99,18.833,-27.55,491,491,491,8,Whole rock and biotite,Rb-Sr ,-,-,Garub,Namibia,Africa
+100,19.667,-28.5,,,,,,,,,Bokiesbank,Namibia,Africa
+101,43.267,10.4,,,,,,,,,Darkainle,Somalia,Africa
+102,30.283,-23.25,2059,2051,2051,6,zircon,U-Pb,syenite,LA-MC-ICP-MS,Schiel,South Africa,Africa
+103,31.133,-24,2012,2060,2060,2,Baddeleyite,U-Pb,Carbonatite,SIMS,Phalaborwa,South Africa,Africa
+104,29.95,-24.85,,,,,,,,,Magnet Heights,South Africa,Africa
+105,29.817,-24.967,1341,1341,1341,37,Whole rock and biotite,Rb-Sr ,Ijolite and nepheline syenite,-,Spitskop,South Africa,Africa
+106,27.167,-23.867,1000,1000,1000,200,Monazite,Pb-Pb ,-,-,Glenover,South Africa,Africa
+107,26.2,-25.133,,1190,1190,80,Whole Rock,Sm-Nd,Carbonatite,-,Goudini,South Africa,Africa
+108,27.5,-25.05,,,,,,,,,Nooitgedacht,South Africa,Africa
+109,27.5,-25.117,,1246,1246,26,-,Sm-Nd,-,-,Kruidfontein,South Africa,Africa
+110,27.467,-25.317,,,,,,,,,Bulhoekkop and Bulhoek South,South Africa,Africa
+111,27.433,-25.433,,,,,,,,,Welgevonden,South Africa,Africa
+112,28.083,-25.417,,,,,,,,,Pretoria Saltpan,South Africa,Africa
+113,28.433,-25.417,1200,1139.8,1139.8,4.8,Perovskite,U-Pb,co-occurred kimberlite,SIMS,Premier Mine/ Cullinan Diamond Mine(renamed),South Africa,Africa
+114,28.383,-25.6,,,,,,,,,Roodeplaat,South Africa,Africa
+115,28.283,-25.683,,,,,,,,,Derdepoort,South Africa,Africa
+116,27.517,-27.283,,,,,,,,,Tweerivier,South Africa,Africa
+117,26.883,-28.4,1357,1354,1354,11,Phlogopite and carbonate,Rb-Sr,Carbonatite,-,Stukpan,South Africa,Africa
+118,31.433,-28.75,900,900,900,,Biotite,K-Ar,-,-,Bull's Run,South Africa,Africa
+119,29.083,-30.5,63.4,63.4,63.4,,Zircon ,-,-,-,Melkfontein,South Africa,Africa
+120,24.833,-28.85,,,,,,,,,Benfontein,South Africa,Africa
+121,22.8,-29.883,1930,1930,1930,,-,Sm-Nd,-,-,Keikamspoort,South Africa,Africa
+122,17.95,-30.883,,,,,,,,,Sandkopsdrif,South Africa,Africa
+123,20.85,-32.483,74.6,74.6,76.8-72.5,,Biotite,K-Ar,Melilite basalt,-,Saltpetrekop,South Africa,Africa
+124,30.8,12.483,559,550,550,87,Whole rock,Rb-Sr,Ditroite and fluorite vein,,Jebel Dumbeir,Sudan,Africa
+125,35.85,-2.567,1.28,4.057,4.057,0.06,Lava,Ar-Ar,Nephelinite,-,Mosonik,Tanzania,Africa
+126,35.917,-2.767,0,0,0,,-,-,-,-,Oldoinyo Lengai,Tanzania,Africa
+127,35.95,-2.867,0.5,1.2,1.2,,-,-,-,-,Kerimasi,Tanzania,Africa
+128,35.417,-3.183,3.91,4.33,4.63-4.02,0.05/0.02,Minerals rich in K,Ar-Ar,volcanic centers (foidite and phonolite),-,Sadiman,Tanzania,Africa
+129,35.717,-3.417,,,,,,,,,Oldoinyo Dili,Tanzania,Africa
+130,36.6,-3.367,2.12,2.12,2.12,,Whole rock,K-Ar,Olivine basalt,-,Monduli-Arusha tuff cones,Tanzania,Africa
+131,35.667,-3.633,,,,,,,,,Endabash,Tanzania,Africa
+132,35.817,-4.217,1.1,1.1,1.1,,Whole rock,K-Ar,Nephelinite,-,Kwahera(Kwaraha),Tanzania,Africa
+133,35.083,-4.367,,,,,,,,,Basotu,Tanzania,Africa
+134,35.4,-4.433,1.2,1.2,1.2,,Whole rock,K-Ar,Nephelinite,-,Hanang and Balangida,Tanzania,Africa
+135,37.567,-7.433,,,,,,,,,Wigu Hill,Tanzania,Africa
+136,37.6,-7.5,,,,,,,,,Maji Ya Weta,Tanzania,Africa
+137,38.067,-7.833,,,,,,,,,Luhombero,Tanzania,Africa
+138,30.517,-6.8,,719,719,38,"Mineral separators (galena, quartz, red carbonatite)",206Pb-207Pb,-,-,Sangu-Ikola,Tanzania,Africa
+139,32.833,-7.7,1040,1040,1040,40,Biotite,K-Ar,-,-,Ngualla,Tanzania,Africa
+140,33.267,-8.85,,100,100,10,Feldspar,K-Ar,-,-,Songwe,Tanzania,Africa
+141,33.183,-8.967,,,,,,,,,Sengeri Hill,Tanzania,Africa
+142,33.233,-9,,113,113,6,Mica,K-Ar,-,-,Panda Hill,Tanzania,Africa
+143,33.367,-8.917,,118,118,9,Phlogoite,K-Ar,-,-,Mbalizi,Tanzania,Africa
+144,33.2,-9.5,,655,655,,Zircon,U-Pb,-,-,Nachendezwaya,Tanzania,Africa
+145,34.517,-10.05,,,,,,,,,Makonde,Tanzania,Africa
+146,30.25,0.683,0,0,0,,-,14C,-,-,Fort Portal and Kasekere,Uganda,Africa
+147,29.883,0.1,,,,,,,,,Katwe-Kikorongo,Uganda,Africa
+148,30.083,-0.233,0.45,0.45,0.45,0.15,Whole rock,K-Ar ,Mafurite,-,Bunyaruguru,Uganda,Africa
+149,34.2,2.833,15.5,15.5,15.5,0.5,Whole rock,K-Ar ,Analcime phonolite,-,Toror,Uganda,Africa
+150,34.1,2.833,,,,,,,,,Theno,Uganda,Africa
+151,34.283,2.15,22.1,22.1,32.3-5,,"Whole rock, nepheline","K-Ar, K-Ar ","Nephelinite and melanephelinite, -",-,Napak,Uganda,Africa
+152,34.45,1.75,,,,,,,,,Lolekek,Uganda,Africa
+153,34.367,1.167,,,,,,,,,Budeda,Uganda,Africa
+154,34.35,1.033,,,,,,,,,Sekululu,Uganda,Africa
+155,34.283,0.867,32.5,25,25,2.5,-,K-Ar,-,-,Bukusu,Uganda,Africa
+156,34.183,0.683,40,40,40,,-,Nd-Sr,-,-,Tororo,Uganda,Africa
+157,34.15,0.65,,40,40,,-,-,-,-,Sukulu,Uganda,Africa
+158,32.85,-10.167,679,679,679,25,Phlogopite,K-Ar,Carbonatite,-,Nkombwa,Zambia,Africa
+159,30.017,-15.183,106.5,106.5,113-101,,Phlogopite and amphibole,K-Ar ,Sövite,-,Kaluwe,Zambia,Africa
+160,30.1,-15.217,,,,,,,,,Nachomba,Zambia,Africa
+161,30.183,-15.333,,,,,,,,,Mwambuto,Zambia,Africa
+162,30.283,-15.35,,,,,,,,,Chasweta,Zambia,Africa
+163,28.583,-15.55,,,,,,,,,Mkwisi,Zambia,Africa
+164,28.45,-15.883,,,,,,,,,Keshya,Zambia,Africa
+165,28.967,-16.267,,,,,,,,,Marindagomo,Zimbabwe,Africa
+166,30.35,-16.333,,,,,,,,,Dande-Doma,Zimbabwe,Africa
+167,32.15,-16.467,,,,,,,,,Kapfrugwa,Zimbabwe,Africa
+168,26.867,-18.15,89,89,89,3,Phlogopite,K-Ar,-,-,Katete,Zimbabwe,Africa
+169,31.75,-19.067,,,,,,,,,Dorowa,Zimbabwe,Africa
+170,31.717,-19.2,209,209,209,16,Biotite ,Rb-Sr ,Ijolite,-,Shawa,Zimbabwe,Africa
+171,32.3,-19.75,127,127,127,4,Biotite ,K-Ar ,-,-,Chishanya,Zimbabwe,Africa
+172,-127.5,58.7,,,,,,,,,Kechika area,Canada,America North
+173,-123.75,56.45,344,344,344,,Mica,K-Ar ,,,Aley,Canada,America North
+174,-124.5,55.667,,365,365,16,Zircon,Pb-Pb,Carbonatite,-,Lonnie,Canada,America North
+175,-124.417,55.717,340,357,357,17,Zircon,U-Pb,Biotite-apatite sövite,ID-TIMS,Vergil,Canada,America North
+176,-122.067,54.517,,,,,,,,,Wicheeda Lake,Canada,America North
+177,-118.883,52.383,202,202,202,,Phlogopite,K-Ar,-,-,Howard Creek,Canada,America North
+178,-119.1,52.4,351,,,,,,,,Paradise Lake,Canada,America North
+179,-119.15,52.4,325,357,357,17,Zircon,U-Pb,Pyrochlore-amphibole-apatite beforsite,ID-TIMS,Verity,Canada,America North
+180,-119.15,52.283,,,,,,,,,Bone Creek,Canada,America North
+181,-119.183,52.133,328,328,328,30,Zircon,U-Pb,Beforsite,-,Mud Lake,Canada,America North
+182,-118.807,51.592,,359.3,359.3,2,Zircon,U-Pb,Carbonatite,LA-ICP-MS,Mount Grace,Canada,America North
+183,-118.61,51.298,,813,813,27,Titanite and apatite,U-Th-Pb,Carbonatite and fenlite,-,Perry River,Canada,America North
+184,-118.4,50.933,,,,,,,,,Three Valley Gap,Canada,America North
+185,-116.5,51.5,356.5,356.5,356.5,1,Peroverskite,U-Pb,Ijolite,-,Ice River,Canada,America North
+186,-115.917,63.55,1785,1785,1785,,Biotite,K-Ar ,-,-,Bigspruce Lake,Canada,America North
+187,-113.967,63.283,2592,2592,2592,3.3/-2.9,Titanite,U-Pb ,Carbonatite,-,Leith Lake,Canada,America North
+188,-111,67.75,2595,2595,2595,2,Monazite,U-Pb ,Carbonatite,-,Grays Bay,Canada,America North
+189,-94.667,62.583,2686,2686,2686,,-,Rb-Sr,-,-,Kaminak Lake,Canada,America North
+190,-109.167,59.833,,,,,,,,,Nisikkatch Lake,Canada,America North
+191,-100.15,56.65,,1800,1800,24,Garnet,U-Pb,Carbonatite,ID-TIMS,Eden Lake,Canada,America North
+192,-92,54.8,1824,1865,1865,22,Zircon,U-Pb,Sövite,ID-TIMS,Carb Lake,Canada,America North
+193,-89.917,52.917,1005,1093,1093,1.7,Baddeleyite,U-Pb,Silicocarbonatite,ID-TIMS,Big Beaver House,Canada,America North
+194,-89.6,52.617,1145,1083,1083,1.2,Baddeleyite,U-Pb,Sövite,ID-TIMS,Schryburt Lake,Canada,America North
+195,-92.283,51.367,2566,2566,2566,,Galena,U-Pb ,Quartz-carbonate ,-,Springpole Lake,Canada,America North
+196,-84.833,51.083,,,,,,,,,Albany Forks,Canada,America North
+197,-81.017,50.75,1635,1769,1769,23,Zircon,Pb-Pb,Sövite,-,Argor,Canada,America North
+198,-81.167,50.217,1695,1886,1886,0.9,Zircon,U-Pb,Sövite,-,Goldray,Canada,America North
+199,-81,49.917,,,,,,,,,Lewers Township,Canada,America North
+200,-81.5,50,,1114.7,1114.7,1.1,Baddeleyite,U-Pb,"Amphibole-magnetite-phlogopite-olivine-apatite
+sövite",ID-TIMS,Valentine Township,Canada,America North
+201,-82.083,49.833,1072,1075,1075,15,wholerock,Rb-Sr,"dike like mass mainly of carbonatite,",-,Clay-Howells,Canada,America North
+202,-83.417,50.333,,,,,,,,,Martison Lake,Canada,America North
+203,-84.333,50.167,,,,,,,,,Nagagami River Belt,Canada,America North
+204,-86.2,49.967,,1022,1022,31,amphibole,K-Ar,fenite,-,Chipman Lake,Canada,America North
+205,-82.817,49.317,1740,1896.8,1896.8,1.4,baddeleyite,U-Pb,sövite,ID-TIMS,Cargill,Canada,America North
+206,-86.717,49.033,1023,1157.2,1157.2,2.3,Baddeleyite,U-Pb,Carbonatite,SIMS,Prairie Lake,Canada,America North
+207,-84.667,48,1048,1142.6,1142.6,1.6,Kimzeyite,Pb-Pb,Apatite-phlogopite-olivine silicocarbonatite,ID-TIMS,Firesand River,Canada,America North
+208,-83.083,48,1015,1107,1107,,Zircon,U-Pb,-,-,Nemegosenda Lake,Canada,America North
+209,-83.183,47.917,1872,1882,1882,3.9,Zircon,Pb-Pb,Apatite sövite,ID-TIMS,Borden,Canada,America North
+210,-83.167,47.75,1108,1102,1167-1067,,#NAME?,"K-Ar, Rb-Sr, Rb-Sr ",-,-,Lackner Lake and Portage,Canada,America North
+211,-83.317,46.983,1103,1103,1103,,Biotite,K-Ar,-,-,Seabrook Lake,Canada,America North
+212,-81.717,46.583,1560,1880.6,1880.6,2.4,Baddeleyite,Pb-Pb,Sövite,ID-TIMS,Venturi Township (Spanish River),Canada,America North
+213,-81.333,46.317,,,,,,,,,Kusk Lake,Canada,America North
+214,-81.233,46.367,1196,1196,1196,11,Biotite,K-Ar ,Fenite,-,Nemag Lake,Canada,America North
+215,-79.95,46.45,,,,,,,,,Springer Township,Canada,America North
+216,-79.917,46.25,,,,,,,,,Iron Island,Canada,America North
+217,-79.75,46.25,,,,,,,,,Burritt Island,Canada,America North
+218,-79.583,46.25,560,585,585,19,Zircon,Pb-Pb,Sövite,ID-TIMS,Manitou Islands,Canada,America North
+219,-79.333,46.25,568,577,577,1,Zircon,U-Pb,Nepheline syenite,-,Callander Bay,Canada,America North
+220,-78.9,46.067,576,576,576,40,Whole rock,K-Ar ,-,-,Brent,Canada,America North
+221,-78.25,46.1,,,,,,,,,Allan Lake,Canada,America North
+222,-76.783,45.75,,,,,,,,,Sullivan Island,Canada,America North
+223,-75.65,45.667,,,,,,,,,Dam Lake,Canada,America North
+224,-75.7,45.6,,,,,,,,,Partridge Lake,Canada,America North
+225,-75.867,45.583,930,1028,1028,-,Apatite,Sm-Nd,carbonatite,-,Meach Lake,Canada,America North
+226,-75.733,45.567,,,,,,,,,Haycock Property,Canada,America North
+227,-75.7,45.567,,,,,,,,,Quinville and Templeton,Canada,America North
+228,-75.55,45.467,190,190,190,,Phlogopite,K-Ar,-,-,Francon Quarry - Orleans,Canada,America North
+229,-74.333,45.567,,,,,,,,,St-Andre,Canada,America North
+230,-74,45.5,117,113,113,2.1,Apatite,Pb-Pb,Carbonatite,LA-ICP-MS,Oka,Canada,America North
+231,-73.617,45.567,,,,,,,,,Francon Quarry - Montreal,Canada,America North
+232,-75.967,46.783,,,,,,,,,Baie Mercier,Canada,America North
+233,-75.533,48.617,973,973,973,36,Biotite,K-Ar ,-,-,Megiscane Lake,Canada,America North
+234,-76.833,49.25,,,,,,,,,Canton Grevet,Canada,America North
+235,-76.533,49.817,,1894.2,1894.2,3.5,Zircon,U-Pb,Alkaline complex,-,Montviel,Canada,America North
+236,-75.883,49.583,2691,2690,2690,5/-3,Zircon,U-Pb,-,-,Lac Shortt,Canada,America North
+237,-75,49.767,2640,2677,2677,-,Apatite,U-Th-Pb,Carbonatite,-,Dolodau Stock,Canada,America North
+238,-73,49.5,879,879,879,,-,K-Ar,-,-,Crevier,Canada,America North
+239,-71.233,48.8,564,564,564,,Whole rock and biotite,K-Ar ,-,-,Arvida,Canada,America North
+240,-71.067,48.55,642,571,571,5,Phlogopite,Ar-Ar,,,St-Honore,Canada,America North
+241,-68.267,49.2,,,,,,,,,Baie-Comeau,Canada,America North
+242,-58.917,50.833,569,566,566,,Biotite,K-Ar,-,-,Baie-Des-Moutons,Canada,America North
+243,-59.25,55.25,572,572,590.9-548.2,,"Perovskite, phlogopite","U-Pb, Ar-Ar ",-,-,Aillik Bay,Canada,America North
+244,-68.833,56.417,1873,1873,1873,53,Whole rock,K-Ar ,Lamprophyre,-,Castignon Lake,Canada,America North
+245,-68.417,57.08,,,,,,,,,Eldor (Lake LeMoyne),Canada,America North
+246,-64.983,59.233,572,573,608.4-535,,"Perovskite, phlogopite","U-Pb, Ar-Ar ",-,-,Torngat Mountains,Canada,America North
+247,-77.317,58.15,,,,,,,,,Narsaaluk,Canada,America North
+248,-75.85,60.283,2659,2659,2659,1.9,Zircon,Pb-Pb,-,-,Lac Couture,Canada,America North
+249,-33.15,68.617,50.3,50.3,50.3,1.4,Titanite and apatite,Fission-track,-,-,Gardiner,Greenland,America North
+250,-53.1,71.4,600,600,600,15,Biotite,K-Ar,-,-,Quigussaq,Greenland,America North
+251,-53.583,66.917,,,,,,,,,Holsteinsborg,Greenland,America North
+252,-51.7,65.383,172,165,165,0.9,Phlogopite,Rb-Sr,Carbonatite,TIMS,Qaqarssuk,Greenland,America North
+253,-51.25,66.5,601,564.8,564.8,4.9,Phlogopite,Rb-Sr,Carbonatite,TIMS,Sarfartoq,Greenland,America North
+254,-51.75,65.417,2655,3007,3007,2,Baddeleyite,U-Pb,Carbonatite,ID-TIMS,Tupertalik,Greenland,America North
+255,-50,62.667,150,150,150,,,,,,Frederikshabs Isblink,Greenland,America North
+256,-49.5,61.9,162,162,162,,,,,,Ilulilarssuk,Greenland,America North
+257,-48.05,61.233,1327,1325,1325,6,Zircon,U–Pb,Syenites,,Gronnedal-Ika,Greenland,America North
+258,-45.583,61.15,,1176,1176,8,Apatite,Pb-Pb,Phosphorus,Finnigan MAT 262 mass spectrometer,Qagssiarssuk,Greenland,America North
+259,-45.417,61.183,,,,,,,,,Narssarssuaq,Greenland,America North
+260,-45.167,61.133,1238,,1341-1152,,Whole rock,Rb-Sr ,-,-,Igaliko,Greenland,America North
+261,-119.583,48.967,,,,,,,,,Shankers Bend Diatreme,USA,America North
+262,-115.433,48.433,94,94,94,,Biotite,Rb-Sr,Biotitite,-,Rainy Creek,USA,America North
+263,-109.733,48.167,,52,52,2,Biotite,K-Ar,Carbonatite,,Rocky Boy Stock,USA,America North
+264,-113.333,45.5,95,95,99-90,,Monazite,Pb-alpha ,-,-,Ravalli and Lemhi Counties,USA,America North
+265,-104.45,44.483,44.5,51.45,51.45,0.08,K-feldspar,Ar-Ar,Carbonatite,-,Bear Lodge Mountains,USA,America North
+266,-105.6,40.95,,,,,,,,,Sloan Pipe,USA,America North
+267,-96.2,40.3,,510,540/480,14/20,Zircon,U-Pb,Syenite,-,Elk Creek,USA,America North
+268,-105.467,38.517,,,,,,,,,Amethyst and Gribble Mountain,USA,America North
+269,-105.55,38.417,,,,,,,,,McCoy Gulch,USA,America North
+270,-105.483,38.433,,,,,,,,,Goldie,USA,America North
+271,-105.467,38.35,528,528,535-506,,"Amphibole and biotite, whole rock and mineral, titanite","K-Ar, Rb-Sr, fission-track ","-, mineral-rock and nepheline syenite, -",,McClure Mountain-Iron Mountain,USA,America North
+272,-105.45,38.333,,,,,,,,,Wet Mountains,USA,America North
+273,-105.367,38.267,511,511,511,8,Whole rock,Rb-Sr ,-,-,Democrat Creek,USA,America North
+274,-105.55,38.267,551,551,551,,Riebeckite,K-Ar ,Fenite,,Gem Park,USA,America North
+275,-107.05,38.25,579,,579/1487,,Whole rock and mineral,"K-Ar, Rb-Sr",Iron hill complex,-,Iron Hill,USA,America North
+276,-115.533,35.483,1415,1371,1371,10,Monazite,Th-Pb,Carbonatite,LASS-ICP-MS,Mountain Pass,USA,America North
+277,-106.983,34.167,,449,449,16,Biotite,K-Ar,Silicocarbonatite,-,Lemitar Mountains,USA,America North
+278,-106.967,33.867,,,,,,,,,Chupadera Mountains,USA,America North
+279,-92.767,35.017,,,,,,,,,Perry And Conway Counties,USA,America North
+280,-93.167,34.5,,,,,,,,,Potash Sulphur Springs,USA,America North
+281,-93.167,34.333,,,,,,,,,Montgomery County,USA,America North
+282,-92.867,34.45,99,99,99,,"Biotite, whole rock, apatite and titanite ","K-Ar, Rb-Sr, fission-track ","-, -, carbonatite and syenite",-,Magnet Cove,USA,America North
+283,-74.7,41.233,430,431,431,,Biotite,"K-Ar, Rb-Sr",Nepheline syenite,-,Beemerville,USA,America North
+284,-60.717,-15.5,,,,,,,,,Cerro Manomo,Bolivia,America South
+285,-66.95,-17.017,,,,,,,,,Cerro Sapo,Bolivia,America South
+286,-66.967,-17.017,,,,,,,,,Chiaracke,Bolivia,America South
+287,-66.683,-0.283,,,1328/~200,58,Zircon,U-Pb,carbonatite,LA-ICP-MS,Seis Lagos,Brazil,America South
+288,-54.233,-0.5,,589,589,18,-,-,-,-,Maicuru,Brazil,America South
+289,-43.367,-9.3,2011,2011,2011,6,Zircon and baddeleyite ,U-Pb ,Carbonatite,-,Angico dos Dias,Brazil,America South
+290,-51.667,-15.533,,,,,,,,,Morro Do Engenho,Brazil,America South
+291,-51.75,-16,,,,,,,,,Caiapo,Brazil,America South
+292,-50.7,-17.5,98,98,130-70,,-,K-Ar,-,-,Santo Antonio Da Barra,Brazil,America South
+293,-47.867,-18.033,,82,82,3,Baddeleyite,U-Pb,apatitite/magnetitite,LA-ICP-MS,Catalao II,Brazil,America South
+294,-47.833,-18.133,82.9,78,78,1,Perovskite,U-Pb,phlogopite-picrites,LA-ICP-MS,Catalao I,Brazil,America South
+295,-46.833,-18.917,81.6,79.1,79.1,8.7,Apatite,fission-track,Carbonatite,-,Serra Negra,Brazil,America South
+296,-46.783,-19.05,80.7,87.1,87.1,3.7,Apatite,fission-track,Carbonatite,-,Salitre,Brazil,America South
+297,-46.1,-19.35,78.2,78.2,78.2,4,Whole rock,K-Ar ,Pulaskite,-,Sao Gotardo,Brazil,America South
+298,-46.95,-19.667,87.2,87.2,87.2,4.4,Biotite,K-Ar ,Glimmerite,-,Araxa,Brazil,America South
+299,-46.833,-19.883,69.5,79.15,79.15,0.6,Phlogopite,Ar-Ar,Syenites and bebedourite,high-resolution laser-heating 40Ar/39Ar geochronology,Tapira,Brazil,America South
+300,-47.6,-23.433,127.7,124.9,124.9,9.5,Biotite,K-Ar,Shonkinite,-,Ipanema,Brazil,America South
+301,-46.783,-24.183,132.8,132.8,132.8,4.6,-,K-Ar,-,-,Itanhaem,Brazil,America South
+302,-47.817,-24.383,143,134,134,1.6,Biotite,K-Ar,ijolite,-,Juquia,Brazil,America South
+303,-48.133,-24.7,131,134.9,134.9,1.3,Zircon,U-Pb,monzonite,SHRIMP,Jacupiranga,Brazil,America South
+304,-49.2,-24.5,103.1,101.96,101.96,0.65,Biotite,Ar-Ar,melteigite and nepheline syenite,-,Itapirapua,Brazil,America South
+305,-49.217,-24.683,,128,128,19,-,Rb-Sr,-,-,Barra do Itapirapua,Brazil,America South
+306,-49.2,-24.75,66.3,70,70,1,-,-,-,-,Mato Preto,Brazil,America South
+307,-50.25,-27.667,76,76,76,,-,K-Ar,-,-,Lages,Brazil,America South
+308,-49.15,-27.9,113.1,131,131,1,-,Ar-Ar,-,-,Anitapolis,Brazil,America South
+309,-57.167,1.983,1025,1025,1025,28,Feldspar,K-Ar,-,-,Twareitau,Guyana,America South
+310,-55.95,-22.65,128,128,128,5,Biotite,K-Ar ,Sövite,-,Chiriguelo (Cerro Chiriguelo),Paraguay,America South
+311,-56.25,-22.75,98,86.3,86.3,2.6,Apatite,Fission-track ,Pyroxenite and carbonatite,-,Cerro Sarambi,Paraguay,America South
+312,-65.167,6,,,,,,,,,Cerro Impacto,Venezuela,America South
+313,162.683,-78.25,531,531,531,5.5,Zircon,U-Pb ,,,South Victoria Land,Antarctica,Antarctica
+314,71.183,34.25,,,,,,,,,Khyber,Afghanistan,Asia
+315,68.1,33.233,,,,,,,,,Dasht-I-Nawar,Afghanistan,Asia
+316,63.567,30.45,,3.83,3.83,,Phlogopite,Ar-Ar,Sövite,-,Khanneshin,Afghanistan,Asia
+317,63.567,29.7,,,,,,,,,Zardag,Afghanistan,Asia
+318,79,39.5,332,266,266,5.3,Monazite,Th–Pb,Carbonatite,SIMS,Wajiltag,China,Asia
+319,82.417,42.217,,266.5,266.5,2.9,Whole rock,Sm-Nd,Alkali granite,-,Keqikeguole,China,Asia
+320,82.95,42.333,,931,931,28,Zircon,U-Pb,Alkali rocks,-,Yilanlik,China,Asia
+321,86.167,41.333,6.3,814.7,814.7,3.6,Baddeleyite,Pb-Pb,Carbonatite,SIMS,Yuli(Qieganbulake),China,Asia
+322,101,39.167,,405,405,21,Zircon,U-Pb,Carbonatite,SIMS,Taohualashan,China,Asia
+323,110,41.75,,1317,1317,140,Apatite,Sm-Nd,coarse-grained dolomite,-,Bayan Obo,China,Asia
+324,110.833,38.333,134.8,132.3,132.3,2.1,Zircon,U-Pb,Trachytic porphyry,SHRIMP,Zijinshan,China,Asia
+325,113,40,229,132.9,132.9,0.6,Zircon,U-Pb,Tashan carbonatite,LA-ICP-MS,Huairen-Yaozitou (Datong),China,Asia
+326,115.217,40.367,228,218,218,2,Zircon,U-Pb,Syenite,SHRIMP II,Fanshan,China,Asia
+327,121.85,39.58333,,,,,,,,,Southern Liaoning,China,Asia
+328,117.833,36.5,127,118,118,8.4,Phlogopite-whole rock-apatite,Rb-Sr,Carbonatite,-,Central Shandong Province(Laiwu-Zibo),China,Asia
+329,117.2,34.75,110,129.55,129.55,0.68,Bastnaesite,Th-Pb,Carbonatite,LA-ICP-MS,Weishan(Chishan),China,Asia
+330,110.167,34.667,181,209,209,2.9,Titanite,U-Pb,Carbonatite,LA-ICP-MS,Huayangchuan,China,Asia
+331,110,34.333,206,208.9,208.9,4.6,Monazite,U-Th-Pb,Carbonatite,SIMS,Huanglongpu,China,Asia
+332,104.867,33.917,13,23.09,23.09,0.15,Pplogopite,Ar-Ar,kamafugite,-,Lixian,China,Asia
+333,106.667,32.467,,,,,,,,,Lijiahe,China,Asia
+334,106.567,32.45,,869,869,4,Zircon,U-Pb,syenite,LA-ICP-MS,Shuimo,China,Asia
+335,106.717,32.45,462,891,891,7,Zircon,U-Pb,ijolite,SIMS,Pinghe,China,Asia
+336,109.833,32.5,264,426.5,426.5,8,Zircon,Th-Pb,Carbonatite,LA-ICP-MS,Miaoya(Zhushan),China,Asia
+337,110.333,31.833,265,441.8,441.8,2.2,Zircon,U-Pb,Syenite,LA-ICP-MS,Shaxiongdong,China,Asia
+338,95,29.5,4.5,4.5,4.5,,Phlogopite,K-Ar,Carbonatite,-,Namjagbarwa,China,Asia
+339,102,28.833,34,26.6,26.6,0.3,Zircon,U-Pb,Syenite,SIMS,Maoniuping,China,Asia
+340,71.417,25.733,,,,,,,,,Danta-Langera-Mahabar,India,Asia
+341,71.867,25.733,,68.57,68.57,0.08,Biotite,Ar-Ar,alkali pyroxenite,-,Sarnu-Dandali(Barmer),India,Asia
+342,75.783,27.833,,,,,,,,,Khetri,India,Asia
+343,74.867,26.6,,,,,,,,,Kishengarh,India,Asia
+344,72.517,24.833,67,68.53,68.53,0.16,Biotite,Ar-Ar,alkali olivine gabbro,-,Mundwara,India,Asia
+345,74.133,24.583,959,1473,1473,63,whole rock,Sm-Nd,carbonatite,-,Newania,India,Asia
+346,70.167,24,,,,,,,,,Kala Doongar,India,Asia
+347,71.55,21.033,,,,,,,,,Rajula,India,Asia
+348,74.017,22.15,,,,,,,,,Panwad-Kawant,India,Asia
+349,74.2,22.1,,,,,,,,,Bakhatgarh-Phulmahal,India,Asia
+350,74.017,22.05,,63,63,2,whole rock and phlogopite,Rb-Sr,carbonatite,-,Siriwasan-Dughda,India,Asia
+351,74.067,21.983,67,65.5,65.5,0.8,Phlogopite,Ar-Ar,Carbonatite,-,Amba Dongar,India,Asia
+352,90.833,25.5,107,107,107,4,Whole rock,K-Ar ,Lamprophyre,-,Swangkre,India,Asia
+353,92.117,25.567,107,106.8,106.8,1.5,Zircon,U-Pb,Syenite,SIMS,Sung Valley,India,Asia
+354,92.517,26.017,105.2,106.8,106.8,0.8,Zircon,U-Pb,Syenite,SIMS,Jasra,India,Asia
+355,93.4,26.2,105,105,105,,Apatite ,Fission-track,-,-,Samchampi,India,Asia
+356,72.967,18.3,,,,,,,,,Murud Janjira,India,Asia
+357,81.167,17.483,,,,,,,,,Kunavaram,India,Asia
+358,79.933,16.067,1242,1242,1242,33,Whole rock,Rb-Sr,-,-,Elchuru,India,Asia
+359,79.617,15.95,,,,,,,,,Chintalacheruvu,India,Asia
+360,77.783,12.167,2436,2404,2404,36,whole rock - minerals,Sm-Nd,carbonatite,-,Hogenakal,India,Asia
+361,78.45,12.467,759,700,700,30,phlogopite,K-Ar,-,-,Samalpatti,India,Asia
+362,78.533,12.417,770,801,801,10,Whole rock,Pb-Pb,Carbonatite,-,Sevattur,India,Asia
+363,78.25,11.683,,,,,,,,,Salem-Attur (Udaiyapatti),India,Asia
+364,77.8,11.717,685,,771/599,22/16,Phlogopite,K-Ar ,Carbonatite,,Pakkanadu & Mulakkadu,India,Asia
+365,77.117,11.033,,,,,,,,,Ajjipuram,India,Asia
+366,77.167,10.15,,,,,,,,,Munnar,India,Asia
+367,77.25,9.75,,2453,2453,16,Zircon,U-Pb,carbonatite,LA-ICP-MS,Kambammettu (Khambamettu),India,Asia
+368,77.717,8.183,,,,,,,,,Kudangulam,India,Asia
+369,53.167,24.917,,,,,,,,,Zirqa Island,Iran,Asia
+370,68.417,53.25,534,534,547-521,,-,K-Ar,-,-,Barchinskii,Kazakhstan,Asia
+371,68.833,53.167,531,531,563-500,,-,K-Ar,-,-,Krasnomaiskii,Kazakhstan,Asia
+372,78.683,41.65,322,322,330-314,,-,K-Ar,-,-,Kaichinskii,Kirgystan,Asia
+373,70.783,39.533,,,,,,,,,Matchinskii,Kirgystan,Asia
+374,128.017,37.85,,232.9,232.9,1.6,Monazite,Pb-Th,Carbonatite,SHRIMP,Hongcheon area,Korea,Asia
+375,104.167,44.333,139.9,136.6,136.6,"2,7",Phlogopite,Ar-Ar,Syenite,-,Mushgai Khudag,Mongolia,Asia
+376,104.35,44.333,130.6,130.6,130.6,9.3,Whole rock-minerals,Rb-Sr,Syenite,-,Bayan Khoshuu,Mongolia,Asia
+377,104.683,44.267,,,,,,,,,Tsogt Ovoo,Mongolia,Asia
+378,108.217,43.65,,152.5,158-147,,,K-Ar,syenite,,Ulgii,Mongolia,Asia
+379,105.533,42.983,222.2,222.2,222.2,3.2,Whole rock-minerals,Rb-Sr,Syenite,-,Luugin gol,Mongolia,Asia
+380,59.65,21.95,220,154.6,154.6,1.8,Mica,Ar-Ar,Alkaline,,Asseel,Oman,Asia
+381,71.167,34.45,,,,,,,,,Mohmand Agency,Pakistan,Asia
+382,71.133,34.333,,30,30,1.5,apatite,fission-track,carboantite,-,Loe Shilman,Pakistan,Asia
+383,71.667,34.567,,,,,,,,,Jawar,Pakistan,Asia
+384,71.7,34.55,,29.4,29.4,1.47,Apatite,fission-track,carboantite,-,Silai Patti,Pakistan,Asia
+385,72.417,34.683,,,,,,,,,Jambil,Pakistan,Asia
+386,72.517,34.367,,297,297,4,-,Rb-Sr,nepheline syenites and ijolite,-,Koga area,Pakistan,Asia
+387,72.717,34.117,,,,,,,,,Tarbela,Pakistan,Asia
+388,32.133,68.717,385,382.3,382.3,5.3,Calcite-Dolomite-Whole rock,Th-Pb,carboantite,ID-TIMS,Seblyavr,Russia,Asia
+389,32.467,68.633,,1945,1945,4,Zircon,U-Pb,Carbonatite,-,Gremyakha-Vyrmes,Russia,Asia
+390,36.117,68.133,,377,377,4,phlogopite,Ar-Ar,Nepheline syenite,-,Kontozerskii,Russia,Asia
+391,37.117,67.067,,,,,,,,,Pesochnyi,Russia,Asia
+392,33.783,67.717,368,383,383,7,perovskite,U-Pb,Pyroxenite xenoliths,LA-ICP-MS,Khibiny,Russia,Asia
+393,32.95,67.433,372,369.6,369.6,5.3,Biotite-Whole rock,Rb-Sr,Carbonatite,-,Ozernaya Varaka,Russia,Asia
+394,32.8,67.417,364,377,377,3,schorlomite,U-Pb,Carboantite,LA-ICP-MS,Afrikanda,Russia,Asia
+395,33.067,67.383,,381,381,9,Perovskite,U-Pb,Olivinite,LA-ICP-MS,Lesnaya Varaka,Russia,Asia
+396,33.5,67.3,505,377,377,1,Garnet,U-Pb,Ijolite,ID-TIMS,Salmagorskii (Salmagorsky),Russia,Asia
+397,32.3,67.083,,368,368,15,Whole rock,K-Ar,Lamprophyre,-,Elovyi Island,Russia,Asia
+398,32.267,67.1,,385.6,385.6,3.1,Apatite,Th-Pb,Ijolite,TIMS,Kandagubskii,Russia,Asia
+399,33.383,66.867,475,475,475,,Whole rock,K-Ar,Monchiquite and fourchite,-,Kandalakshskii,Russia,Asia
+400,34.45,66.583,373.1,377,377,3.7,Baddeleyite,U-Pb,Phlogopite-pyroxene phoscorite,TIMS,Turiy Peninsula,Russia,Asia
+401,30.483,67.567,500,365.3,365.3,8,Apatite,Pb-Pb,Sövite,TIMS,Kovdor,Russia,Asia
+402,29.167,66.95,,375,375,2,Garnet,U-Pb,Ijolite,TIMS,Sallanlatvi,Russia,Asia
+403,30.117,66.8,391,368,368,3,perovskite,U-Pb,Nepheline pyroxenite,LA-ICP-MS,Vuoriyarvi,Russia,Asia
+404,31.667,66.283,,1994.8,1994.8,9.4,Baddeleyite,U-Pb,Carboantite,SHRIMP II,Tiksheozero,Russia,Asia
+405,31.95,66.067,2080,2086,2086,30,Zicon,U-Pb,Syenite,SHRIMP II,Elet’ozerskii,Russia,Asia
+406,47.8,67.7,517,517,546-505,,Whole rock and phlogopite ,K-Ar ,Lamprophyre and alkaline picrite,-,Rumyanichnyi,Russia,Asia
+407,50.5,64.217,612,606,606,10,-,-,-,-,Chetlasskii,Russia,Asia
+408,60.567,55.983,478,417.3,417.3,2.8,Zicon,U-Pb,carboantite,LA-ICP-MS,Vishnevogorskii (Vishnevye Mountains),Russia,Asia
+409,60.233,55.067,312,428.3,428.3,8.5,Zicon,U-Pb,miaskite,LA-ICP-MS,Ilmenogorskii,Russia,Asia
+410,99.35,74.517,,,,,,,,,Lunnyi,Russia,Asia
+411,101.433,70.95,258,250.2,250.2,0.3,Baddeleyite,U-Pb,carboantite,ID-TIMS,Guli,Russia,Asia
+412,103.167,70.967,218,250,250,1,Garnet,U-Pb,pegmatoid veins,ID-TIMS,Odikhincha,Russia,Asia
+413,105.167,71.067,,,,,,,,,Nemakit & Satellite Plugs,Russia,Asia
+414,103.467,70.717,238,238,238,,Phlogopite,K-Ar ,-,-,Kugda,Russia,Asia
+415,100.1,70.2,,,,,,,,,Changit,Russia,Asia
+416,100.167,70.083,,,,,,,,,South Satellite of Changit,Russia,Asia
+417,100.267,70.2,,,,,,,,,West Satellite of  Changit,Russia,Asia
+418,102.017,70.317,265,,363-167,,-,K-Ar,-,-,Dalbykha,Russia,Asia
+419,102.117,70,220,220,225-215,,Biotite,K-Ar,-,-,Bor-Uryakh,Russia,Asia
+420,105.417,70.25,239,239,245-233,,-,K-Ar,-,-,Magan,Russia,Asia
+421,105.167,70.25,,,,,,,,,Yraas,Russia,Asia
+422,102.133,68.7,,,,,,,,,Essei,Russia,Asia
+423,113.067,70.983,,,,,,,,,"Orto-Yrigakhskoe, Tundrovoye and Nomottookhskoe",Russia,Asia
+424,116.583,71,,681,681,6,biotite,Ar-Ar,carbonatite breccia,-,Tomtor,Russia,Asia
+425,116.5,70.85,,,,,,,,,Chimaara,Russia,Asia
+426,113.167,69.383,,,,,,,,,Mald’zhangarskii,Russia,Asia
+427,99.283,59.333,,231.1,231.1,2.7,Rippite,Ar-Ar,carboantite,-,Chadobetskaya,Russia,Asia
+428,94.2,59.283,,629.2,629.2,5.9,Phlogopite,Ar-Ar,carboantite,-,Penchenginskii,Russia,Asia
+429,91.5,59.233,605,,660-550/251,,Whole rock,K-Ar,-,-,Kiiskii,Russia,Asia
+430,88.2,55,,509,509,10,-,Sm-Nd,-,-,Petropavlovskii,Russia,Asia
+431,87.5,50.2,474,506.8,506.8,3.5,phlogopite,Ar-Ar,micaceous clinopyroxenite,-,Edel'veis,Russia,Asia
+432,100.467,53.633,628,628,628,21,,,,,Bolshetagninskii,Russia,Asia
+433,100.517,53.517,703,645,645,6,phlogopite,Ar-Ar,ankerite carbonatite,,"Nizhnesayanskii (Beloziminsky, Belaya Zima)",Russia,Asia
+434,100.417,53.45,,,,,,,,,"Verkhnesayanskii (Sredneziminsky, Srednyaya Zima)",Russia,Asia
+435,96.533,50.567,404,499,499,39,,,,,Kharly,Russia,Asia
+436,103.033,52.05,680,632,632,2,Zircon,U-Pb,ijolite,-,Zhidoy,Russia,Asia
+437,104.917,50.667,,,,,,,,,Torey(Torei),Russia,Asia
+438,107.067,51.933,122,122,122,4,Whole rock,Rb-Sr ,Carbonatite,-,Yuzhnoe,Russia,Asia
+439,107.167,51.85,118,130,130,1,Zircon,U-Pb,carbonatite,SHRIMP II,Khaluta,Russia,Asia
+440,107.133,51.65,118,126,126,16,Biotite-barite-calcite-bastnaesite,Rb-Sr,carbonatite,-,Arschan（Arshan?）,Russia,Asia
+441,107.483,51.917,118,126.64,126.64,0.85,Zircon,U-Pb,carbonatite,SHRIMP II,Oshurkovo,Russia,Asia
+442,112.45,54.117,329,,532-282,,"Nepheline, whole rock, biotite",K-Ar,"Theralite, nepheline syenite, nepheline syenite",-,Saizhenskii (Snezhnoe?),Russia,Asia
+443,114.5,56.6,593,596,596,3.5,Zircon,U-Pb,carbonatite,SHRIMP II,Vesloe (Veseloe),Russia,Asia
+444,115.083,56.5,624,624,624,3,arfvedsonite,Ar-Ar,carbonatite,-,Pogranichnoe,Russia,Asia
+445,119.067,58.4,134,134,134,,Phlogopite,K-Ar ,Lamproite,-,Malomurunskii,Russia,Asia
+446,125.3,58.4,1941,1880,1880,13,Zircon,U-Pb,carbonatite,SHRIMP II,Seligdar,Russia,Asia
+447,137.5,60.75,,,,,,,,,Voin,Russia,Asia
+448,137.417,60.683,,,,,,,,,Gek,Russia,Asia
+449,137.383,60.6,,,,,,,,,Povorotnyi,Russia,Asia
+450,136.883,59.933,310,350,350,,phlogopite,K-Ar,Carbonatite,-,Ozernyi,Russia,Asia
+451,136.383,59.75,,,,,,,,,Khamninskii,Russia,Asia
+452,135.833,58.75,667,654,654,7,Zircon,U-Pb,carbonatite,-,Ingili,Russia,Asia
+453,131,56.75,700,690,690,28,Phlogopite ,K-Ar ,carbonatite,,Arbarastakh,Russia,Asia
+454,159.567,54.867,,,,,,,,,Valaginskay Seria,Russia,Asia
+455,134.083,44.5,139,139,145-135,,Nepheline,K-Ar ,Tinguaite and biotite in pyroxenite,-,Koksharovskii,Russia,Asia
+456,131.467,43.3,,24,24,3,-,K-Ar,Basaltoid,-,Amba volcano,Russia,Asia
+457,80.4,8.167,,477.4,477.4,8.7,Rutiles,U-Pb,Carbonatite,,Eppawala,Sri Lanka,Asia
+458,31.317,39.617,24.2,24.9,24.9,0.5,Phlogopite,K-Ar,Carbonatite,-,Kizilcaören district,Turkey,Asia
+459,35.517,39.1,,,,,,,,,Felahiye district,Turkey,Asia
+460,37.633,38.967,,,,,,,,,Sofular area,Turkey,Asia
+461,56.3,25.533,,,,,,,,,Uyaynah area,United Arab Emirates,Asia
+462,56.4,25.317,,,,,,,,,Masfut,United Arab Emirates,Asia
+463,56.067,24.817,,,,,,,,,Hatta Zone,United Arab Emirates,Asia
+464,66.6,40.233,,,,,,,,,Chagatai,Uzbekistan,Asia
+465,103.433,22.517,,28,28,,-,-,-,-,Phong Tho,Vietnam,Asia
+466,45.933,13.8,,840,840,,,Sr-Nd,Whole rock,,Um Sallamiah,Yemen,Asia
+467,119.167,-21.767,,754,754,5,Zirconolite,U-Pb,Dyke swarm,SHRIMP,Mundine Well,Australia,Australasia
+468,116.4,-24.083,,1370,1370,,Zircon,U-Pb,"Ferrocarbonatites, phoscorites, and fenites",LA-ICP-MS,"Gifford Creek (includs Lyons River Sills, Yangibana and Frasers)",Australia,Australasia
+469,122.333,-28.833,"2,664","2,665","2,665",3,Titanite and zircon,U-Pb,-,-,Wallaby,Australia,Australasia
+470,122.533,-28.867,2042,2025,2025,10,-,Re-Os,Kimberlite,-,Mt Weld,Australia,Australasia
+471,123.267,-30.833,,2025,2025,10,-,Re-Os,-,-,Cundeelee (Ponton Creek),Australia,Australasia
+472,127.933,-16.4,1863,,≤ ~ 369Ma,,,,,,Yungul,Australia,Australasia
+473,127.65,-17.633,,1821,1821,4,Zircon,U-Pb,Syenite,-,Copperhead,Australia,Australasia
+474,127.167,-19.283,852,1009,1009,16,Zirconolite,Pb-Pb,Clinopyroxenite,-,Cummins Range,Australia,Australasia
+475,134.267,-23.017,733,731,731,0.2,Zircon,U-Pb,carbonatite,LA-ICP-MS,Mud Tank,Australia,Australasia
+476,138.583,-32.6,,,,,,,,,Walloway Diapir,Australia,Australasia
+477,169.35,-44.1,24.3,24.3,24.3,,"Zircon, sodalite ","U-Pb, Rb-Sr ","Tinguaite, microsyenite",-,Haast River,New Zealand,Australasia
+478,23.283,42.933,375,,435-315,,"Galena, apatite and K-feldspar",U-Pb ,Syenite,-,Svidnya,Bulgaria,Europe
+479,14.183,50.683,31.1,31.1,33.1-23.6,,Whole rock and mineral,K-Ar ,-,-,Roztoky,Czech Republic,Europe
+480,14.133,50.517,,,,,,,,,Kostal,Czech Republic,Europe
+481,29.45,67.8,360,380.3,380.3,7.1,calcite and apatite,Th-Pb,silicocarbonatite and sövites,TIMS,Sokli,Finland,Europe
+482,27.75,65.933,2020,2020,2020,,Zircon,U-Pb,-,-,Laivajoki,Finland,Europe
+483,27.65,65.867,1875,2020,2020,,Zircon,U–Pb,-,-,Kortejarvi,Finland,Europe
+484,28.85,63.317,,,,,,,,,Panjavaara,Finland,Europe
+485,27.733,63.133,2609,2617.4,2617.4,9.6,Zircon,U–Pb,Apatite sövite,TIMS,Siilinjarvi,Finland,Europe
+486,27.433,61.767,1750,1792,1792,0.9,Zircon,U–Pb,Alvikite,TIMS,Halpanen,Finland,Europe
+487,22.25,60.45,,1796,1796,9,Zircon,U–Pb,carbonatite,SIMS,Naantali,Finland,Europe
+488,4.233,44.9,8.5,8.5,8.5,0.2,-,K-Ar,-,-,Chabrieres,France,Europe
+489,12.2,51.517,89,72,72,1,Baddeleyite,U–Pb,Beforsite,solution,Delitzsch,Germany,Europe
+490,7.183,50.4,0,0.017,0.017,,Zircon,U-Th,Carbonatite,SIMS,Laacher See (Eifel),Germany,Europe
+491,6.667,50.25,0.5,0.5,0.631-0.357,,-,K-Ar,-,-,Auf Dickel,Germany,Europe
+492,7.683,48.067,16.4,16.4,16.4,,"Apatite, whole rock and mineral","Fission track, Rb-Sr ","Carbonatite, diatreme breccia",-,Kaiserstuhl （in Upper Rhine Graben）,Germany,Europe
+493,8.8,47.767,15.7,15.7,15.7,,-,K-Ar,-,-,Hegau（in Upper Rhine Graben）,Germany,Europe
+494,12.267,42.867,0.3,0.3,0.3,,-,Ar-Ar,-,-,San Venanzo,Italy,Europe
+495,12.85,42.6,0.2,0.2,0.2,,Phlogopite ,Ar-Ar,Carbonatite,-,Polino,Italy,Europe
+496,12.933,42.417,0.6,0.6,0.6,,"Kalsilite, phlogopite ",Ar-Ar,"Lava, pyroclastic rock",-,Cupaello,Italy,Europe
+497,13.083,42.1,0.5,0.5,0.5,,K-feldspar,Ar-Ar,-,-,Oricola,Italy,Europe
+498,15.633,40.967,0.1,0.1,0.1,0.01,Phlogopite,Ar-Ar,-,-,Monticchio,Italy,Europe
+499,22.9,70.583,501,574,574,5,Zircon,U-Pb,Carbonatite,ID-TIMS,Sørøy,Norway,Europe
+500,23.167,70.367,483,483,533-470,,Nepheline; Zircon,K-Ar; U-Pb,"Alkaline nepheline-syenite
+pegmatites ",-,Seiland,Norway,Europe
+501,22.7,70.283,523,523,523,2,Zircon,U-Pb,Nepheline syenite pegmatite,-,Lillebukt,Norway,Europe
+502,22.95,70.183,,,,,,,,,Pollen,Norway,Europe
+503,9.283,59.3,564,564,598-543,,"Whole rock and mineral, phlogopite, whole rock, biotite and phlogopite","Rb-Sr, Rb-Sr, Pb-Pb, Ar-Ar","-, -, carbonatite and silicate rock, -",-,Fen,Norway,Europe
+504,22.75,53.767,,348,348,15,Zircon,U–Pb,Albitite,SIMS,Tajno,Poland,Europe
+505,-3.933,38.9,6,6,8.7-1.6,,Whole rock,K-Ar ,Volcanic rock,-,Calatrava,Spain,Europe
+506,22.7,65.667,1142,1142,1142,35,Phlogopite,K-Ar ,Associated breccia,-,Kalix area,Sweden,Europe
+507,17.767,62.467,542,542,542,16,Phlogopite,K-Ar ,-,-,Avike Bay,Sweden,Europe
+508,17.5,62.5,553,589.7,589.7,4.4,Baddeleyite,U-Pb,Magnetite-biotite sövite,TIMS,Alno,Sweden,Europe
+509,27.017,49.017,1700,1700,1700,,Nepheline and biotite,K-Ar ,,,Proskurovskii,Ukraine,Europe
+510,28.217,49.267,2060,2060,2060,,Zircon,U-Pb,,,Antonovskii,Ukraine,Europe
+511,36.25,47.233,1820,2074.4,2074.4,6.3,Zircon,U–Pb,olivinephlogopite alvikite,ID-TIMS,Chernigovskii,Ukraine,Europe
+512,-5.033,57.967,394,429.2,429.2,0.5,Zircon,U–Pb,quartz syenite,ID-TIMS,Borralan,United Kingdom,Europe
+513,-13.983,28.667,27.5,23.2,23.2,0.2,Zircon,U–Pb,Carbonatite,-,"Fuerteventura, Esquinzo",Canaries,Oceanic Islands
+514,-14.067,28.367,24.2,22.1,22.1,0.9,"Biotite and feldspar, biotite ",K-Ar ,"Carbonatite, carbonatite",-,"Fuerteventura, Ajui-Solapa",Canaries,Oceanic Islands
+515,-24.983,16.85,5.7,5.7,5.7,,-,Rb-Sr,-,-,Sao Vicente,Cape Verdes,Oceanic Islands
+516,-24.7,14.867,1.4,1.4,2.1-0,,"Biotite, whole rock, whole rock",K-Ar ,"Sövite, Carbonatite lava flow",-,Brava,Cape Verdes,Oceanic Islands
+517,-24.5,14.917,4.2,4.2,4.8-3.7,,Biotite ,K-Ar ,Carbonatite,-,Fogo,Cape Verdes,Oceanic Islands
+518,-23.7,15.1,7.7,7.7,9.8-2.1,,"Mica, -","K-Ar, Rb-Sr","Carbonatite, -",,Sao Tiago,Cape Verdes,Oceanic Islands
+519,-23.167,15.2,8.9,8.9,11.1-6.8,,"Whole rock, - ","K-Ar, Rb-Sr","Carbonatite, -",-,Maio,Cape Verdes,Oceanic Islands
+520,69.667,-49.617,,,,,,,,,Mont Auber de la Rue,Kerguelen,Oceanic Islands
+521,101.896,28.4086,,28,28,0.2,Zircon,U–Pb,syenite,SIMS,Muluozhai,China,Asia
+522,101.95,27.2,,12.7,12.7,0.2,Zircon,U–Pb,syenite,SIMS,Dalucao(Daluxiang),China,Asia
+523,101.916,28.2107,,28.8,28.8,0.3,Zircon,U–Pb,syenite,SIMS,Lizhuang,China,Asia
+524,111.836,34.3536,,208.4,208.4,3.6,Molybdenite,Re-Os,-,-,Huangshui’an,China,Asia
+525,114.44319,40.3525,,1765,1765,35,Apatite,U–Pb,carbonatite,LA-ICP-MS,Yousuobao(Huai'an),China,Asia
+526,113.66673,40.59639,,1681,1681,61,Apatite,U–Pb,carbonatite,LA-ICP-MS,Hunyuanyao(Fengzhen),China,Asia
+527,82.69,42.31,,,,,,,,,Tasidouwei,China,Asia
+528,73.7242,22.2988,,,,,,,,,Chhaktalo,india,Asia
+529,73.4089,21.4552,,,,,,,,,Mahdawa,india,Asia
+530,72.3698,21.413,,,,,,,,,Hingoria,india,Asia
+531,86.301,23.0477,,,,,,,,,Beldith (Purulia),india,Asia
+532,86.3331,23.0478,,,,,,,,,Mednitarr,india,Asia
+533,86.5731,22.9947,,,,,,,,,Kutni,india,Asia
+534,86.5584,22.9959,,,,,,,,,Dandodih Gamardih,india,Asia
+535,86.6101,22.9786,,,,,,,,,Chirugora,india,Asia
+536,86.6268,22.9567,,922.4,922.4,10.4,Zircon,U-Pb,syenite,SHRIMP II,Sushina,india,Asia
+537,77.5542,14.9524,,,,,,,,,Khaderpet pipe,india,Asia
+538,82.5481,24.4702,,,,,,,,,Chitrangi Region,india,Asia
+539,69.1093,23.9438,,,,,,,,,Pachcham Islands,india,Asia
+540,77.1263,10.5729,,,,,,,,,Ariyalur,india,Asia
+541,75.54,22.375,,,,,,,,,Lower Narmada Valley,india,Asia
+542,80.625,17.29,,,,,,,,,Kannegiri Hills,india,Asia
+543,79.583,14.8333,,,,,,,,,Vinjamur,India,Asia
+544,83.05,18.25,,,,,,,,,Bora,India,Asia
+545,80.5514,7.64504,,,,,,,,,Kawisigamuwa,Sri Lanka,Asia
+546,107.6959,53.674666,,1017.4,1017.4,3.2,magnesioriebeckite,Ar-Ar,alkaline metasomatite,-,Baikal,Russia,Asia
+547,34.9895,67.8115,,387,387,7,Zircon,U–Pb,Ultrabasic rocks and alkali syenite,-,Kurga,Russia,Asia
+548,32.0211,67.4253,,379,379,21,Whole rock+Mineral fractions,Rb-Sr,Agpaitic syenite,-,Niva,Russia,Asia
+549,33.6842,67.131,,380,380,5,-,-,-,-,Ingozero,Russia,Asia
+550,124.9375,58,,1906,1906,6,,,,,Muostalaah,Russia,Asia
+551,125.3333,56.8333,,,2292 to1764,,,,,,Birikeen,Russia,Asia
+552,125.9083,56.8738,,1878,1878,17,,,,,Ust-Chulman,Russia,Asia
+553,116.583,71,,400,400,4,biotite,Ar-Ar,carbonatite,-,Tomtor(2),Russia,Asia
+554,100.407,53.55,,583.7,583.7,3.4,-,Ar-Ar,carbonatite dyke,-,Yuzhnaya,Russia,Asia
+555,-119.115,52.382,,340.9,340.9,5.8,Zircon,U–Pb,carbonatite,LA-ICP-MS,Serpentine Creek,Canada,America North
+556,-118.96,52.163,,497.6,497.6,2,Zircon,U–Pb,carbonatite,LA-ICP-MS,Felix,Canada,America North
+557,-119,52.378,,489.7,489.7,8.4,Zircon,U–Pb,carbonatite,LA-ICP-MS,Little Chicago,Canada,America North
+558,-118.732,51.344,,704,704,88,Zircon,U–Pb,carbonatite,LA-ICP-MS,Ratchford Creek,Canada,America North
+559,-42.025,63.24,,2664,2664,4/-2,Zircon,U-Pb,carbonatite,,Singertat,Greenland,America North
+560,-56.99,-25.7,,,,,,,,,Sapucai,Paraguay,America South
+561,-57.96,-22.17,,138.7,138.7,0.2,Biotite,Ar-Ar,basanite,-,Valle-mí,Paraguay,America South
+562,-56.95,-25.71,,,,,,,,,Cerro Canãda,Paraguay,America South
+563,-56.78,-25.41,,,,,,,,,Cerro E Santa Elena,Paraguay,America South
+564,-58.2916,-20.0255,,,,,,,,,Cerro Guazu,Paraguay,America South
+565,-54.2218,-30.8915,,,,,,,,,Santa Clara,Brazil,America South
+566,-53.4339,-30.6435,,,,,,,,,Passo Feio (Located in Caçapava do Sul),Brazil,America South
+567,-53.4241,-30.5137,,603.2,603.2,4.5,Zircon,U-Pb,beforsite of carbonatite,LA-ICP-MS,"Picada dos Tocos (also called Mato Grande, Located in Caçapava do Sul)",Brazil,America South
+568,-53.7879,-30.996,,,,,,,,,Joca Tavares,Brazil,America South
+569,-53.8298,-31.0216,,,,,,,,,Porteira,Brazil,America South
+570,-53.8035,-30.9928,,,,,,,,,Santa Inˆes,Brazil,America South
+571,-54.1926,-30.9103,,1110,1110,4.8,Zircon,U-Pb,dolomite metacarbonatite,LA-MC-ICP-MS,Trˆes Estradas,Brazil,America South
+572,-55.0221,-13.9122,,,,,,,,,Planalto da Serra,Brazil,America South
+573,-47.5994,-21.8934,,,,,,,,,Pocos de Caldas,Brazil,America South
+574,-51.5758,-15.6228,,,,,,,,,Santa Fe,Brazil,America South
+575,-51.3549,-15.7899,,,,,,,,,Agua Branca,Brazil,America South
+576,-47.09,-23.099,,,,,,,,,Piedade,Brazil,America South
+577,21.189,62.785,,,,,,,,,Korsnas,Finland,Europe
+578,27.693,65.91,,2020,2020,,Zircon,U–Pb,-,-,Petäikkö-Suvantovaara,Finland,Europe
+579,12.0481,42.066,,0.2,0.2,0.02,,K-Ar,leucitite,-,Pianciano,Italy,Europe
+580,12.4058,42.1354,,0.214,0.214,0.01,,K-Ar,leucitite,-,Ficoreto,Italy,Europe
+581,11.9865,42.5361,,0.25,0.25,0.03,,Ar-Ar,Melilite leucitite,-,Forcinelle,Italy,Europe
+582,-10.058,51.602,,305.66,314.44-296.88,,phlogopite,Ar-Ar,lamprophric pipe and post-orogenic dyke,-,Cahermore,Ireland,Europe
+583,53.553,42.345,,16,16,,-,-,-,-,"""URG""",Germany,Europe
+584,52.826,41.0749,,,117-18,,-,-,-,-,Bonndorf garben,Germany,Europe
+585,28.43,65.13,,2741,2741,2,Zircon,U-Pb,quartz alkali feldspar syenite,TIMS,Likamännikkö,Finland,Europe
+586,35.765,-4.217,,,,,,,,,Gallapo,Tanzania,Africa
+587,33.011,-8.914,,101,101,12,Biotite,K-Ar,-,-,Musensi,Tanzania,Africa
+588,32.75,-9.12,,743,743,30,Biotite,K-Ar,syenitic rocks,-,Mbozi,Tanzania,Africa
+589,30.55,-6.81,,,,,,,,,Kampemba Hill,Tanzania,Africa
+590,-16.03,22.28,,104,104,4,Zircon,U-Pb,carbonatite,SHRIMP,Twihinat,Morocco,Africa
+591,-14.83,22.15,,1850,1850,30,Zircon,U-Pb,carbonatite,SHRIMP,Gleibat Lafhouda,Morocco,Africa
+592,-15.993,22.517,,,,,,,,,Lamlaga,Morocco,Africa
+593,-15,23.22,,,,,,,,,Aghracha,Morocco,Africa
+594,16.62,-24.97,,,,,,,,,São Nicolau,Cape Verdes,Oceanic Islands
