@@ -14,7 +14,12 @@
 
 ---
 
-This repository contains the code and data necessary to reproduce the manuscript's findings.
+This repository contains the code and data that reproduce the manuscript's figures. Clone it with its one
+submodule:
+
+```
+git clone --recursive https://github.com/OlugbojiLab/GlobalUMDTax.git
+```
 
 ## Reproducing the figures
 

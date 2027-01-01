@@ -2,7 +2,7 @@ clear
 close all
 clc
 
-addpath /Users/jjoel/Desktop/Softwares/M_map/m_map;
+addpath <local m_map folder>;  % path redacted for the public repository
 addpath ./landmask
 addpath ./slanCM
 debug = 1;

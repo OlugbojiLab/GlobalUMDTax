@@ -1,5 +1,5 @@
 localBaseDir = '/scratch/tolugboj_lab/';
-%localBaseDir = '/Users/stevecarr/Documents/bluehive/';
+%localBaseDir = '<local mount>/';  % path redacted for the public repository
 FUNCDIR = [localBaseDir 'Prj7_RadonT/RFImager_EvansVersion/2_Functions/'];
 
 maindir = [localBaseDir 'Prj7_RadonT/RFImager_EvansVersion/3_Workflw/Global_codes_Figs/'];

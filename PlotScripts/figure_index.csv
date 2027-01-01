@@ -2,7 +2,7 @@ figure,manuscript_file,script,output,status,notes
 Fig 1,Figure1_CRISPRFDenoising.png,Final/Fig1/Figure1_CRISP_Denoising.m,Figures/Global_Study/Figure1_CRISP_Denoising.png,identical,Pixel-identical to the manuscript file (bytes differ)
 Fig 2,Figure2_PhysicalFeatureSpace.png,Final/Fig2/Figure2_FeatureStatsFinal.m,,revision_analysis,R1 file is this script re-rendered with larger fonts by a revision analysis not yet in this repo
 Fig 3,Figure3_ReclassifyingContinentalLayering_R1.png,Final/Fig3/Figure3_Map.m + Figure3_WaveformsKDE.m + Figure3_Composite.m,Figures/Global_Study/Figure3_Composite.png,identical,Run the three scripts in that order
-Fig 4,Figure4_ClassMaps_R1.png,,,revision_analysis,Revision analysis not yet in this repo; reuses the map helpers of Final/Fig4/Figure4_TectonicValidation.m
+Fig 4,Figure4_ClassMaps_R1.png,,,revision_analysis,Revision analysis not yet in this repo; reuses the map code of Final/Fig4/Figure4_TectonicValidation.m (which draws the submitted Figure 4)
 Fig 5,Figure5_MosaicModel_R1.png,,,artwork,Illustration; no script
 SI 1,FigureS3_SpRFMethodBenchmark.png,Final/Fig1/Provenance/Code_S3_Hua_Sp_Ps.m,,in_repo_unverified,Original processing script kept for the record; not verified runnable
 SI 2,FigureS4_ThermalModelComparison.pdf,,,not_rebuilt,Original script by J. Legre located; not yet adapted
@@ -12,7 +12,7 @@ SI 5,FigureS1_DenoisingGlobalTaxonomy.png,Final/Fig1/Provenance/Code_S1_scatter.
 SI 6,FigureS6_PTConditionsSolidus.pdf,Final/SI_Thermal/DiscontinuityTemperatureVsSolidi.m,Figures/SI_Thermal/FigureS6_PTConditionsSolidus.pdf,rebuilt_verified,
 SI 7,FigureS13_CompositionalModelCAM22.pdf,,,not_rebuilt,Carbonate-proximity input script located; t-SNE panel script not found
 SI 8,FigureS14_CompositionalModelWINTERC.pdf,,,not_rebuilt,Carbonate-proximity input script located; t-SNE panel script not found
-SI 9,FigureS20_C4SubductionCorrelation.png,Final/Figure4_DeepStructureCratonLAB.m,Figures/Global_Study/Figure4_DeepStructureCratonLAB.png,identical,Byte-identical to the full-resolution submitted file (the R1 SI copy is downsampled to 2000 px)
+SI 9,FigureS20_C4SubductionCorrelation.png,Final/SI_Subduction/C4SubductionCorrelation.m,Figures/SI_Subduction/FigureS20_C4SubductionCorrelation.png,identical,Pixel-identical to the full-resolution submitted file when run with a display
 SI 10,FigureR1_DepthMinusLAB.png,,,revision_analysis,Revision analysis not yet in this repo
 SI 11,FigureS2_ResidualNoiseValidation.png,Final/Fig1/Provenance/Code_S2_Residuals_matrix.m,,in_repo_unverified,Original processing script kept for the record; not verified runnable
 SI 12,FigureR1_SparseSolverSynthetic.png,,,revision_analysis,Revision analysis not yet in this repo

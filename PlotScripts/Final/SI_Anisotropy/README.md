@@ -10,7 +10,7 @@ Run from this folder (about 10 minutes, mostly the 3-D interpolation):
 
 ```
 cd PlotScripts/Final/SI_Anisotropy
-matlab -nodisplay -nosplash -batch "AnisotropyGradientCrossSections"
+matlab -nosplash -batch "AnisotropyGradientCrossSections"
 ```
 
 ## What the figure shows
@@ -36,7 +36,7 @@ dφ/dz, in 3DLGL-TPESv.
 
 ## Provenance
 
-Adapted from Jean-Joel Legre's `Final_GlobalRF_Figure3_S14_AnisotropyTransect.m` (Oct 2025). An unmodified copy is
+Adapted from Jean-Joel Legre's `Final_GlobalRF_Figure3_S14_AnisotropyTransect.m` (Oct 2025). A copy, unchanged apart from one redacted local path, is
 in `Provenance/`. The computation is unchanged:
 - interpolation to 0.5° and 10 km;
 - the depth gradient;

@@ -51,11 +51,9 @@ function Figure3_Map()
     end
     temp_200_raw = ncread(CAM22_FILE, 'tmp', [1, 1, d_idx_200], [inf, inf, 1]);
     
-    % Load Votemap (for standard grid)
-    disp('Loading Votemap model for grid...');
-    votmap1 = load('../../Data/GlobalVs_Models/votemap_100_km.mat');
-    xq = double(votmap1.xq);
-    yq = double(votmap1.yq);
+    % Standard 0.1-degree global grid, aligned with maskocean. Bit-identical to the xq/yq grid stored in
+    % votemap_100_km.mat (checked 2027-01-01), so that 397 MB file is not needed.
+    [xq, yq] = meshgrid(-180:0.1:180, -90:0.1:90);
     
     % Load ocean mask
     maskocean = load('../../Data/maskocean.mat').maskocean;
@@ -219,7 +217,7 @@ function Figure3_Map()
 
     function plot_pearson_cratons(lw)
         if nargin < 1, lw = PEARSON_LINEWIDTH; end
-        kml_dir = '../../Draft/PearsonCratons/digitization'; % data lives under Draft/, not duplicated here
+        kml_dir = '../../Data/GeologicalData/PearsonCratons';
         kml_files = dir(fullfile(kml_dir, '*.kml'));
         for i = 1:length(kml_files)
             filename = fullfile(kml_dir, kml_files(i).name);

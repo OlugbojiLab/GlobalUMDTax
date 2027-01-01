@@ -1,5 +1,5 @@
 mntDir = '/gpfs/fs2/scratch/tolugboj_lab/';
-%mntDir = '/Users/stevecarr/Documents/bluehive';
+%mntDir = '<local mount>';  % path redacted for the public repository
 addpath ([mntDir '/Prj7_RadonT/Prj7_US_Earthscope/figures_4pub/m_map/']);
 addpath([mntDir '/Prj7_RadonT/Prj7_US_Earthscope/ccp_codes']);
 addpath ([mntDir '/Prj7_RadonT/RFImager_EvansVersion/1_Functions']);

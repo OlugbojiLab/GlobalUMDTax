@@ -11,8 +11,8 @@ Run each from this folder:
 
 ```
 cd PlotScripts/Final/SI_Thermal
-matlab -nodisplay -nosplash -batch "DiscontinuityTemperatureVsSolidi"
-matlab -nodisplay -nosplash -batch "MeltLikelihoodFromSolidusRatio"
+matlab -nosplash -batch "DiscontinuityTemperatureVsSolidi"
+matlab -nosplash -batch "MeltLikelihoodFromSolidusRatio"
 ```
 
 ## What each figure shows

@@ -24,7 +24,7 @@
 % Output
 %   ../../Figures/SI_Anisotropy/FigureS18_AnisotropyCrossSections.pdf (+ .png), the file name the SI includes
 %
-% Run from this folder:  matlab -nodisplay -nosplash -batch "AnisotropyGradientCrossSections"
+% Run from this folder:  matlab -nosplash -batch "AnisotropyGradientCrossSections"
 
 clear; close all;
 set(groot, 'defaultAxesFontName', 'Arial', 'defaultTextFontName', 'Arial', 'defaultLegendFontName', 'Arial');
