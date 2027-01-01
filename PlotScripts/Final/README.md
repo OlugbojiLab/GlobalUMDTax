@@ -1,8 +1,13 @@
 # Finalized Plotting Scripts
 
-This directory contains the canonical, verified MATLAB scripts used to generate the main-text
-figures for the manuscript, one subfolder per **current** figure number (post-reorder — see
-the numbering note below if you ever touch `Draft/` or `Archive/`).
+This directory contains the canonical scripts for the manuscript's figures: one subfolder per
+main-text figure (**current** numbering; see the numbering note below if you ever touch `Draft/`
+or `Archive/`) and one subfolder per group of Supplementary figures (`SI_*`).
+
+**Which script makes which figure, and whether its output has been checked against the
+manuscript, is listed in [`../figure_index.csv`](../figure_index.csv).** To compare outputs with
+the manuscript's figure files, see "Comparing with the manuscript" in
+[`../README.md`](../README.md).
 
 ## How to run any script here
 
@@ -15,7 +20,8 @@ cd PlotScripts/Final/Fig3
 matlab -nodisplay -nosplash -batch "Figure3_Map"
 ```
 
-All outputs are written to `PlotScripts/Figures/Global_Study/`.
+Main-text outputs are written to `PlotScripts/Figures/Global_Study/`; each `SI_*` folder writes
+to `PlotScripts/Figures/SI_*` of the same name.
 
 ## Figure 1 — CRISP-RF denoising validation (`Fig1/`)
 
@@ -30,6 +36,8 @@ All outputs are written to `PlotScripts/Figures/Global_Study/`.
 * **`Figure2_FeatureStatsFinal.m`** — t-SNE embedding, GMM covariance ellipses, and the
   8-panel box/joint-KDE statistics grid. Self-contained.
   Output: `Figure2_FeatureStatsFinal.png`
+* The revised manuscript's Figure 2 is this script re-rendered with larger fonts; that wrapper
+  is not yet in this repository.
 
 ## Figure 3 — Reclassifying continental layering (`Fig3/`)
 
@@ -54,11 +62,13 @@ rediscover this session):
   the below-map C1-C4 legend + the 2x2 count/box-plot grid on the right.
   Reaches into `../../Draft/PearsonCratons/digitization` the same way `Figure3_Map.m` does.
   Output: `Figure4_TectonicValidation.png`
+* This is Figure 4 of the submitted manuscript. The revised manuscript's Figure 4 (class maps over
+  the tectonic regionalization) reuses this script's map helpers; its script is not yet in this
+  repository.
 
 ## Figure 5 — Mosaic Model
 
-No script — illustrator-produced (Nicoletta Barolini / Lauren Waszek). Final artwork lives at
-`Revisions/tracked_revision/Figures/Revision3_Final_Figure5.png` (outside `PlotScripts/`).
+No script — illustrator-produced (Nicoletta Barolini / Lauren Waszek).
 
 ## Figure-numbering note
 
@@ -69,10 +79,21 @@ discovered during the 2026-09-24 cleanup, were moved to `../Archive/` (via `git 
 history is intact) rather than deleted — see filenames there for why each one was retired
 (e.g. `_STALE`, `_BROKEN`, `_WrongContent`, `_no_cratons`).
 
-## SI and other figures
+## Supplementary figures
 
-Scripts for Supporting Information figures and figures not covered above (`Figure4_SlabProximityAnalysis.m`,
-`Figure5A_PaleoCoastlines.m`, `Figure5B_ModernCoastlines.m`, `Revision1_Summary_Scatter_LAB.m`,
-`FigSup1_SeisVsThermal_Full.m`, `Figure4_DeepStructureCratonLAB.m`) were **not** touched by the
-2026-09-24 cleanup and still live in their previous locations — they weren't in scope and weren't
-re-verified.
+| Folder | Supplementary Figs. | What |
+|---|---|---|
+| [`SI_Clustering/`](SI_Clustering/README.md) | 19–24 | Clustering robustness: validation indices, GMM against k-means and agglomerative clustering, t-SNE against other embeddings, number of clusters. Python; reads the stored clustering results, no refit. |
+| [`SI_Thermal/`](SI_Thermal/README.md) | 6, 26 | Discontinuity temperatures against mantle solidi, and melt likelihood from the solidus ratio. |
+| [`SI_Anisotropy/`](SI_Anisotropy/README.md) | 28 | Discontinuity depths against the depth gradient of the azimuthal-anisotropy fast axis, ten continental transects. |
+| `Figure4_DeepStructureCratonLAB.m` (this folder) | 9 | C4 depth against slab proximity. Output byte-identical to the submitted file. |
+| `Fig1/Provenance/` | 1, 5, 11 | The original CRISP-RF processing scripts, kept for the record; not verified runnable. |
+
+Each `SI_*` folder has a README giving its inputs, the original script it was adapted from (an
+unmodified copy sits in its `Provenance/`), and how its output was checked against the submitted
+figure. Supplementary figures not listed here are not yet rebuilt; `../figure_index.csv` gives
+their status.
+
+No manuscript figure has been traced to `FigSup1_SeisVsThermal_Full.m` or
+`Revision1_Summary_Scatter_LAB.m` in this folder. Unlike the others, they read their data relative
+to `PlotScripts/` (run them from there), and they have not been re-verified.

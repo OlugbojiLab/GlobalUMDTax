@@ -14,6 +14,15 @@
 
 ---
 
-This repository contains the code and data necessary to reproduce the manuscript's findings. 
+This repository contains the code and data necessary to reproduce the manuscript's findings.
 
-Please see the [PlotScripts](PlotScripts/README.md) directory for the MATLAB scripts and detailed instructions for reproducing the main and supplementary figures.
+## Reproducing the figures
+
+- **[`PlotScripts/figure_index.csv`](PlotScripts/figure_index.csv)** lists every figure of the manuscript (main text
+  and Supplementary Information) with the script that makes it, where the output is written, and whether that output
+  has been checked against the manuscript's figure.
+- **[`PlotScripts/Tools/compare_with_submitted.py`](PlotScripts/Tools/compare_with_submitted.py)** compares the
+  outputs with a folder of the manuscript's figure files and prints a table, one line per figure.
+- **[`PlotScripts/README.md`](PlotScripts/README.md)** explains how to run the scripts (MATLAB and Python) and
+  cites the published data sets they use.
+- **[`PlotScripts/Final/README.md`](PlotScripts/Final/README.md)** describes each figure's script.
