@@ -2,9 +2,9 @@
 
 | Supplementary Fig. | Script | Output |
 |---|---|---|
-| 9 | `C4SubductionCorrelation.m` | `FigureS20_C4SubductionCorrelation.png` |
+| 9 | `C4SubductionCorrelation.m` | `SupFig09_C4SubductionCorrelation.png` |
 
-The output name is the file name the SI includes. It goes to `../../Figures/SI_Subduction/`.
+The output goes to `../../Figures/SI_Subduction/`, named by its Supplementary Figure number.
 
 Run from this folder:
 

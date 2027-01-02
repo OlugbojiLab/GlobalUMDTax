@@ -31,10 +31,11 @@ function Figure1_CRISP_Denoising()
     DEPTH_LIM = [60, 300];  % shared depth window across all four panels
 
     %% 1. Load data
-    a   = load('Data_S1a_raw_RF.mat');        % panel (a)
-    b   = load('Data_S1b_sortedRF.mat');      % panel (b)
-    hsp = load('Hua_SpRF_Data.mat');          % panel (c)
-    hps = load('Hua_subset_PsRF_data.mat');   % panel (d)
+    dataDir = '../../Data/CRISPRF_Imaging/';
+    a   = load([dataDir, 'Data_S1a_raw_RF.mat']);        % panel (a)
+    b   = load([dataDir, 'Data_S1b_sortedRF.mat']);      % panel (b)
+    hsp = load([dataDir, 'Hua_SpRF_Data.mat']);          % panel (c)
+    hps = load([dataDir, 'Hua_subset_PsRF_data.mat']);   % panel (d)
 
     % (c)/(d) are row-for-row aligned by station (verified: hsp row i ==
     % hps row i). Sort both by this study's own Ps-RF NVG pick so the
@@ -94,9 +95,9 @@ function Figure1_CRISP_Denoising()
 
     %% 3. Export
     drawnow;
-    out_dir = '../../Figures/Global_Study';
+    out_dir = '../../Figures/Fig1';
     if ~exist(out_dir, 'dir'); mkdir(out_dir); end
-    out_file = fullfile(out_dir, 'Figure1_CRISP_Denoising.png');
+    out_file = fullfile(out_dir, 'Fig1_CRISPRFDenoising.png');
     exportgraphics(f, out_file, 'Resolution', 300);
     fprintf('Saved %s\n', out_file);
 end

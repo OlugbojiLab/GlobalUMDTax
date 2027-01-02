@@ -322,9 +322,9 @@ function Figure3_Map()
     annotation(f, 'textbox', [0.08, 0.68, 0.05, 0.05], 'String', '(a)', 'EdgeColor', 'none', 'FontSize', 30, 'FontWeight', 'bold');
 
     %% Save Figure 1
-    out_dir = '../../Figures/Global_Study';
+    out_dir = '../../Figures/Fig3';
     if ~isfolder(out_dir), mkdir(out_dir); end
-    out_file = fullfile(out_dir, 'Figure3_Map.png');
+    out_file = fullfile(out_dir, 'Fig3_Map.png');
     exportgraphics(f, out_file, 'Resolution', 300);
     disp(['Figure saved as ', out_file]);
     

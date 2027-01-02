@@ -13,7 +13,7 @@
 %       (GPlates Web Service, SETON2012 model; saved 2027-01-01 so the figure no longer needs the live service)
 %   ../../Data/m_map, and plot_geojson_coords.m in this folder
 % Output
-%   ../../Figures/SI_Subduction/FigureS20_C4SubductionCorrelation.png, the file name the SI includes
+%   ../../Figures/SI_Subduction/SupFig09_C4SubductionCorrelation.png
 %
 % Run from this folder:  matlab -nodisplay -nosplash -batch "C4SubductionCorrelation"
 clear; clc; close all;
@@ -211,7 +211,7 @@ ylim([0 100]);
 lgd_inset = legend({'Model', 'Observation'}, 'Location', 'northwest', 'FontSize', 12);
 lgd_inset.Box = 'off';
 
-out_file = fullfile(out_dir, 'FigureS20_C4SubductionCorrelation.png');
+out_file = fullfile(out_dir, 'SupFig09_C4SubductionCorrelation.png');
 fprintf('Saved %s\n', out_file);
 exportgraphics(f, out_file, 'Resolution', 300);
 disp(['Saved ', out_file]);

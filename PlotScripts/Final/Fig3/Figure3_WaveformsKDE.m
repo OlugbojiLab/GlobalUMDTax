@@ -154,8 +154,8 @@ function Figure3_WaveformsKDE()
     
     
     % Save Figure
-    exportgraphics(f, '../../Figures/Global_Study/Figure3_WaveformsKDE.png', 'Resolution', 300);
-    disp('Figure saved as Figures/Global_Study/Figure3_WaveformsKDE.png');
+    exportgraphics(f, '../../Figures/Fig3/Fig3_WaveformsKDE.png', 'Resolution', 300);
+    disp('Figure saved as Figures/Fig3/Fig3_WaveformsKDE.png');
 end
 
 function plotjointkde(main_ax, top_ax, right_ax, x_all, y_all, c_indices, c_colors, cluster_ids, show_xlabel, hist_on_top, show_xticklabels, CFG, LABEL_X_SCATTER, LABEL_Y_SCATTER)
