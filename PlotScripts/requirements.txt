@@ -1,0 +1,8 @@
+# Python packages for the clustering figures (Final/SI_Clustering) and the comparison tool (Tools/).
+# These are the versions tested with Python 3.12 on a fresh clone; nearby versions should also work.
+numpy==2.6.0
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+scikit-learn==1.10.0
+Pillow==13.0.0

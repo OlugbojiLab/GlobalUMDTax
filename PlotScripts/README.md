@@ -36,6 +36,7 @@ git clone --recursive https://github.com/OlugbojiLab/GlobalUMDTax.git
 `--recursive` also fetches `PlotScripts/Data/global_tectonics` (Hasterok et al. 2022), which is a git
 submodule. In an existing clone, run `git submodule update --init`. Every other input is in this
 repository.
+Without it, Figures 3 and 4 and SI 25 stop with `Unable to open file ... plate_boundaries.shp`.
 
 ## Running the scripts
 
@@ -55,7 +56,7 @@ display, and the manuscript's figure files were exported from a session with one
 without `-nodisplay`, or from the MATLAB desktop, to match their pixel size.
 
 **Python** (the clustering figures, SI 19–24): Python 3 with numpy, scipy, pandas, matplotlib and
-scikit-learn. See `Final/SI_Clustering/README.md`.
+scikit-learn; `pip install -r requirements.txt` installs the tested versions. See `Final/SI_Clustering/README.md`.
 
 Main-text figures (details, and the order for Figure 3's three scripts, in
 [`Final/README.md`](Final/README.md)):

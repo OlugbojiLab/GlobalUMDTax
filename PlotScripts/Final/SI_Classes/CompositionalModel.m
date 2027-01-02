@@ -23,5 +23,5 @@
 %
 % Run from this folder:  matlab -nodisplay -nosplash -batch "CompositionalModel"   (about 60 s)
 
-CompositionalModelFigure('CAM22', 'CAM22',     'SupFig07_CompositionalModelCAM22');
+CompositionalModelFigure('CAM22', 'CAM-22',    'SupFig07_CompositionalModelCAM22');
 CompositionalModelFigure('WINT',  'WINTERC-G', 'SupFig08_CompositionalModelWINTERC');
